@@ -10,6 +10,7 @@
 <meta property="og:image" content="/assets/feature_graphic_en.png">
 <link rel="icon" href="/assets/icon.png">
 <link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/cerca.js" defer></script>
 <link rel="alternate" hreflang="it" href="https://dpfguard.it/">
 <link rel="alternate" hreflang="en" href="https://dpfguard.it/en/">
 <link rel="alternate" hreflang="fr" href="https://dpfguard.it/fr/">
@@ -49,6 +50,11 @@
       wypalanie, w czasie rzeczywistym, prosto z telefonu.
     </p>
     <p class="notice"><strong>Zanim zainstalujesz: co jest potrzebne</strong><span>1. <b>Adapter OBD2 Bluetooth</b>: mała wtyczka do gniazda w aucie, zwykle pod kierownicą. Bez niego aplikacja nie odczyta auta (działa tylko Terminarz).</span><span>2. Do DPF jeden z tych silników diesla (w razie wątpliwości sprawdź pojemność w dowodzie rejestracyjnym, pole P.1):</span><span><b>1.5 dCi (1461 cm³)</b>: Dacia Duster, Sandero, Logan · Renault Clio, Mégane, Kangoo, Captur · Nissan Micra, Note, Qashqai, Juke · Mercedes klasy A, B, CLA, GLA 180 CDI/d tylko z silnikiem 1.5, Citan</span><span><b>Mercedes 2.1 CDI (2143 cm³)</b>: GLC 220d/250d · klasa C W205 220-250 BlueTEC/d · GLK · ML 250 · CLS · SLK · Vito, Viano, klasa V, Sprinter · Infiniti Q50 i Q30 2.2d · Jeep Compass i Patriot 2.2 CRD. Sprawdzone na GLC 250d z 2016. Mercedes klasy A, B, CLA i GLA (1.8 i 2.1), klasa C W204 oraz klasa E W212 jeszcze nie działają.</span><span><b>Renault 1.6 dCi (1598 cm³)</b> od 2016: Trafic III (także Trafic II 2.0 dCi, 1995 cm³) · Mégane IV, Scénic IV · Kadjar · Talisman · Nissan Qashqai, X-Trail (także 1.7 dCi, 1749 cm³, od 2019), NV300 · Opel Vivaro · Fiat Talento. Sprawdzone na Trafic III z 2019 i Qashqai 1.7 z 2019.</span><span>3. Auto z 2008 roku lub nowsze.</span><span>Dane silnika, kody błędów i Terminarz: <b>bezpłatnie w każdym zgodnym aucie</b>. Twojego silnika jeszcze nie ma? <a href="#tester">Zostań testerem</a>.</span></p>
+    <div class="car-search" id="car-search">
+      <label for="car-q">Znajdź swoje auto</label>
+      <input id="car-q" type="search" autocomplete="off" placeholder="Np. Qashqai, Duster, C 220">
+      <div class="car-result" aria-live="polite"></div>
+    </div>
     <div class="btn-row">
       <a class="play-badge" href="https://play.google.com/store/apps/details?id=it.dpfguard.app">
         <img src="/assets/google-play-badge-pl.png" alt="Pobierz z Google Play">
