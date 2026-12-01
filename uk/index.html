@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPF Guard — сажовий фільтр DPF у реальному часі</title>
+<meta name="description" content="DPF Guard контролює сажовий фільтр твого дизеля через OBD2: стан регенерації, кількість сажі, температуру та інше, у реальному часі. Контроль DPF для Dacia, Renault, Nissan, Mercedes і Fiat; дані двигуна і коди помилок безкоштовно для будь-якого авто з OBD2.">
+<meta property="og:title" content="DPF Guard">
+<meta property="og:description" content="Контролюй сажовий фільтр і регенерацію свого дизеля в реальному часі.">
+<meta property="og:image" content="/assets/feature_graphic_en.png">
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/cerca.js" defer></script>
+<link rel="alternate" hreflang="it" href="https://dpfguard.it/">
+<link rel="alternate" hreflang="en" href="https://dpfguard.it/en/">
+<link rel="alternate" hreflang="fr" href="https://dpfguard.it/fr/">
+<link rel="alternate" hreflang="de" href="https://dpfguard.it/de/">
+<link rel="alternate" hreflang="es" href="https://dpfguard.it/es/">
+<link rel="alternate" hreflang="ro" href="https://dpfguard.it/ro/">
+<link rel="alternate" hreflang="pl" href="https://dpfguard.it/pl/">
+<link rel="alternate" hreflang="el" href="https://dpfguard.it/el/">
+<link rel="alternate" hreflang="uk" href="https://dpfguard.it/uk/">
+<link rel="alternate" hreflang="x-default" href="https://dpfguard.it/">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/uk/">
+      <img src="/assets/icon.png" alt="">
+      DPF Guard
+    </a>
+    <nav class="lang-switch">
+      <a href="/">IT</a>
+      <a href="/en/">EN</a>
+      <a href="/fr/">FR</a>
+      <a href="/de/">DE</a>
+      <a href="/es/">ES</a>
+      <a href="/ro/">RO</a>
+      <a href="/pl/">PL</a>
+      <a href="/el/">EL</a>
+      <a href="/uk/" class="active">UK</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <img class="icon" src="/assets/icon.png" alt="DPF Guard">
+    <h1>DPF Guard</h1>
+    <div class="accent-rule"></div>
+    <p class="sub">
+      Контролюй сажовий фільтр (DPF) свого дизеля і його регенерацію
+      в реальному часі, прямо з телефона.
+    </p>
+    <p class="notice"><strong>Перед встановленням: що потрібно</strong><span>1. <b>Адаптер OBD2 Bluetooth</b>: маленький штекер, який вставляється в роз'єм авто, зазвичай під кермом. Без нього застосунок не прочитає авто (працює лише Календар).</span><span>2. Для DPF — один із цих дизельних двигунів (якщо не впевнений, подивися об'єм двигуна в техпаспорті, поле P.1):</span><span><b>1.5 dCi (1461 см³)</b>: Dacia Duster, Sandero, Logan · Renault Clio, Mégane, Kangoo, Captur · Nissan Micra, Note, Qashqai, Juke · Mercedes A, B, CLA, GLA 180 CDI/d лише з 1.5, Citan</span><span><b>Mercedes 2.1 CDI (2143 см³)</b>: GLC 220d/250d · C W205 220-250 BlueTEC/d · GLK · ML 250 · CLS · SLK · Vito, Viano, V, Sprinter · Infiniti Q50 і Q30 2.2d · Jeep Compass і Patriot 2.2 CRD. Перевірено на GLC 250d 2016 року. Mercedes A, B, CLA, GLA (1.8 і 2.1), C W204 і E W212 поки не працюють.</span><span><b>Renault 1.6 dCi (1598 см³)</b> з 2016 року: Trafic III (також Trafic II 2.0 dCi, 1995 см³) · Mégane IV, Scénic IV · Kadjar · Talisman · Nissan Qashqai, X-Trail (також 1.7 dCi, 1749 см³, з 2019), NV300 · Opel Vivaro · Fiat Talento. Перевірено на Trafic III 2019 року і Qashqai 1.7 2019 року.</span><span><b>Fiat 1.3 MultiJet 95 к.с. (1248 см³)</b> Euro 6 з 2015 року: Lancia Ypsilon · Fiat Panda, 500, Punto. Перевірено на Lancia Ypsilon.</span><span>3. Авто 2008 року або новіше.</span><span>Дані двигуна, коди помилок і Календар: <b>безкоштовно на кожному сумісному авто</b>. Твого двигуна тут немає? <a href="#tester">Стань тестувальником</a>.</span></p>
+    <div class="car-search" id="car-search">
+      <label for="car-q">Знайди своє авто</label>
+      <input id="car-q" type="search" autocomplete="off" placeholder="Напр. Qashqai, Duster, C 220">
+      <div class="car-result" aria-live="polite"></div>
+    </div>
+    <div class="btn-row">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=it.dpfguard.app">
+        <img src="/assets/google-play-badge-uk.png" alt="Завантажити з Google Play">
+      </a>
+      <a class="btn ghost" href="#parameters">Переглянути параметри</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="screens">
+      <div class="screen">
+        <img src="/assets/screens/en/fap_normale.png" alt="Вкладка DPF у звичайному стані" width="720" height="1280" loading="lazy">
+        <p>Звичайний стан</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/fap_regen.png" alt="Вкладка DPF під час регенерації" width="720" height="1280" loading="lazy">
+        <p>Триває регенерація</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/motore.png" alt="Вкладка Двигун зі стандартними даними OBD2" width="720" height="1280" loading="lazy">
+        <p>Вкладка Двигун</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/diagnostica.png" alt="Вкладка Діагностика з лампою Check Engine і кодами помилок" width="720" height="1280" loading="lazy">
+        <p>Вкладка Діагностика</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Навіщо DPF Guard</h2>
+    <p class="lead">
+      Короткі поїздки та їзда переважно містом заважають сажовому фільтру
+      регенеруватися — а це якраз найпоширеніші умови. DPF Guard показує,
+      що відбувається з DPF, поки ти їдеш, тож ти знаєш, коли достатньо
+      трохи довшої поїздки, без візиту на СТО лише для того, щоб дізнатися.
+    </p>
+  </div>
+</section>
+
+<section id="parameters">
+  <div class="wrap">
+    <h2>Параметри, які контролюються</h2>
+    <p class="lead">
+      Читаються прямо з блока керування двигуном через OBD2 і оновлюються
+      в реальному часі під час їзди.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Стан регенерації</h3>
+        <p>Одразу видно, чи DPF регенерується: активно, коли блок керування очищує фільтр, або пасивно, з гарячим DPF і сажею, що зменшується.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Кількість сажі</h3>
+        <p>Скільки сажі накопичилося у фільтрі, зі шкалою, що підлаштовується під регенерації твого авто: відсоток і приблизна кількість км до наступної.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Температура DPF</h3>
+        <p>Температура фільтра під час їзди і регенерації.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Перепад тиску</h3>
+        <p>Ключовий показник того, наскільки забитий фільтр.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Результат регенерації</h3>
+        <p>Сажа, що залишилася після останньої регенерації, і невдалі спроби, щоб рано помітити незавершений цикл.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Історія регенерацій</h3>
+        <p>Остання регенерація завжди на виду під станом DPF, з таймером для поточної, і список тих, які бачив застосунок, включно з перерваними.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Відстань після останньої регенерації</h3>
+        <p>Рахується застосунком за одометром, починаючи з першої регенерації, побаченої з підключеним застосунком.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Загальний пробіг та інше</h3>
+        <p>Загальний пробіг, швидкість, температура охолоджувальної рідини і напруга акумулятора, у ряду компактних карток.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="obd2">
+  <div class="wrap">
+    <h2>Для кожного авто, безкоштовно</h2>
+    <p class="lead">
+      Навіть якщо твій двигун ще не підтримується для контролю DPF, DPF Guard читає стандартні дані OBD2, які має надавати кожне авто. Без покупки.
+    </p>
+    <div class="compat-grid">
+      <div class="compat">
+        <h3>Дані двигуна</h3>
+        <p>Оберти, швидкість, температура рідини й оливи, повітря на впуску, тиск у рейці, напруга акумулятора та інше: показуються лише ті параметри, які заявляє твоє авто.</p>
+      </div>
+      <div class="compat">
+        <h3>Коди помилок двигуна</h3>
+        <p>Лампа Check Engine і збережені, очікувані та постійні коди помилок з описом. Для кодів DPF — також що робити. Лише читання: жодного стирання, яке приховало б несправність.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="agenda">
+  <div class="wrap">
+    <h2>Календар: терміни твого авто</h2>
+    <p class="lead">
+      ТО, олива, фільтри, ремінь ГРМ, страховка, податок, техогляд: DPF Guard нагадує про терміни для будь-якого авто, навіть без адаптера.
+    </p>
+    <div class="compat-grid">
+      <div class="compat">
+        <h3>За датою, за км або обидва</h3>
+        <p>Що настане раніше. Повторювані нагадування починаються знову самі від дати і км виконаної роботи, а історія зберігає, що ти зробив.</p>
+      </div>
+      <div class="compat">
+        <h3>Сповіщення вранці</h3>
+        <p>Нагадування, коли термін наближається, і в сам день, навіть із закритим застосунком. Для того, що не можна забути: "Нагадувати, доки не виконаю".</p>
+      </div>
+      <div class="compat">
+        <h3>Пробіг з авто (Pro)</h3>
+        <p>З підключеним адаптером пробіг оновлюється сам, якщо авто його надає; інакше вводиш вручну. Якщо авто кілька, кожне впізнається, коли вставляєш адаптер.</p>
+      </div>
+    </div>
+    <p class="lead" style="margin-top: 24px">Безкоштовно з 1 авто і 2 нагадуваннями; DPF Guard Pro додає необмежену кількість авто і нагадувань.</p>
+    <div class="screens" style="margin-top: 32px; max-width: 700px">
+      <div class="screen">
+        <img src="/assets/screens/en/agenda.png" alt="Список нагадувань за терміновістю" width="720" height="1280" loading="lazy">
+        <p>Нагадування за терміновістю</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/agenda_nuova.png" alt="Нове нагадування із шаблонів" width="720" height="1280" loading="lazy">
+        <p>Нове нагадування із шаблонів</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/agenda_fatto.png" alt="Позначити виконаним, з пробігом з авто" width="720" height="1280" loading="lazy">
+        <p>Позначити виконаним</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Як це працює</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Підключи адаптер</h3>
+        <p>Встав адаптер у роз'єм під кермом і першого разу з'єднай його з телефоном через Bluetooth.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Відкрий застосунок</h3>
+        <p>DPF Guard сам підключається до останнього адаптера і читає дані прямо з авто, без інструментів СТО. Працює і на Android-магнітолах із Play Store (не Android Auto): DPF на екрані панелі, без телефона.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Їдь поінформованим</h3>
+        <p>Коли DPF починає регенерацію, звучить гучний сигнал, навіть з телефоном у кишені й вимкненим екраном. А коли фільтр майже повний, він попереджає заздалегідь, щоб ти міг проїхати рівно.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="compat-grid">
+      <div class="compat">
+        <h3>Який адаптер</h3>
+        <p>
+          Потрібен адаптер OBD2 Bluetooth, з тих, що продаються онлайн (шукай <strong>ELM327</strong>). Ми перевірили його з <strong>vLinker</strong> і <strong>Vgate iCar</strong>; інші зазвичай теж працюють, але деякі дешеві моделі менш надійні.
+        </p>
+      </div>
+      <div class="compat">
+        <h3>Сумісні двигуни</h3>
+        <p>
+          Контроль DPF працює на <strong>1.5 dCi</strong> (Renault, Dacia, Nissan і Mercedes 180 з 1.5), перевірено на Dacia Duster і Mercedes A 180 CDI, і на <strong>Mercedes 2.1 CDI</strong>, перевірено на GLC 250d 2016 року. Також на <strong>Renault 1.6 dCi</strong> з 2016 року, перевірено на Trafic III 2019 року, на <strong>Nissan 1.7 dCi</strong> (Qashqai, X-Trail) з 2019 року, перевірено на Qashqai 2019 року, і на <strong>Fiat 1.3 MultiJet</strong> Euro 6 з 2015 року (Lancia Ypsilon, Fiat Panda, 500, Punto), перевірено на Lancia Ypsilon. Потрібне авто 2008 року або новіше: якщо бачиш дані у вкладці Двигун, твоє авто працює. DPF можна спробувати безкоштовно перед покупкою. Якщо твоє авто не надсилає дані DPF, застосунок скаже про це під час спроби. Інші дизельні двигуни на підході.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tester">
+  <div class="wrap">
+    <h2>Твій двигун ще не підтримується? Стань тестувальником</h2>
+    <p class="lead">Ми додаємо нові дизельні двигуни з допомогою тих, хто на них їздить. Ми вже працюємо над Peugeot/Citroën 1.6 HDi/BlueHDi і 2.0 HDi.</p>
+    <p class="lead">Ми надішлемо тобі тестову версію: зроби кілька поїздок зі своїм адаптером і надішли нам дані, які застосунок експортує без особистої інформації. Напиши нам авто, рік, двигун і адаптер. Або знайди своє авто в застосунку і натисни "Повідомте мене, коли моє авто підтримуватиметься".</p>
+    <div class="btn-row">
+      <a class="btn primary" href="mailto:support@dpfguard.it?subject=Become%20a%20tester&amp;body=Car%3A%0AYear%3A%0AEngine%20%28if%20you%20know%20it%29%3A%0AOBD2%20adapter%3A%0A">Стати тестувальником</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Контакти</h2>
+    <div class="contact-grid">
+      <div class="compat">
+        <h3>Підтримка</h3>
+        <p>Проблеми з підключенням до адаптера або дивні показники.</p>
+        <a class="mail" href="mailto:support@dpfguard.it">support@dpfguard.it</a>
+      </div>
+      <div class="compat">
+        <h3>Пропозиції</h3>
+        <p>Ідеї, нові функції, двигуни для підтримки.</p>
+        <a class="mail" href="mailto:feedback@dpfguard.it">feedback@dpfguard.it</a>
+      </div>
+      <div class="compat">
+        <h3>Інформація</h3>
+        <p>Усе інше.</p>
+        <a class="mail" href="mailto:info@dpfguard.it">info@dpfguard.it</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <p>Дані двигуна, коди помилок і Календар (1 авто і 2 нагадування) безкоштовно для кожного авто. DPF Guard Pro — одноразова покупка: необмежений контроль DPF (спершу спробуй безкоштовно 4 рази по 3 хвилини), необмежені авто й нагадування, пробіг з авто. Вже розблокував DPF? У тебе вже є Pro. Без підписок, реклами й акаунта.</p>
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=it.dpfguard.app">
+      <img src="/assets/google-play-badge-uk.png" alt="Завантажити з Google Play">
+    </a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="/uk/privacy/">Політика конфіденційності</a>
+      <a href="#contact">Контакти</a>
+    </div>
+    <p class="foot-note">DPF Guard не пов'язаний і не схвалений Renault, Dacia, Nissan, Mercedes-Benz, Fiat чи іншим виробником. Назви марок належать їхнім власникам і використовуються лише для позначення сумісності. Український переклад ще не перевірений носієм мови.</p>
+    © 2026 DPF Guard
+  </div>
+</footer>
+
+</body>
+</html>
