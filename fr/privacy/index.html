@@ -94,12 +94,12 @@
       <li>
         <strong>État de l'achat</strong> : si vous débloquez la version
         complète par un achat intégré, l'état du déblocage et la date d'achat fournie par Google Play sont enregistrés
-        localement sur l'appareil. Avant l'achat, l'Application compte aussi, sur l'appareil, combien des 4 essais gratuits du FAP ont été utilisés. Les paiements sont entièrement gérés par
+        localement sur l'appareil. Avant l'achat, l'Application compte aussi, sur l'appareil, combien des 3 essais gratuits du FAP ont été utilisés. Les paiements sont entièrement gérés par
         Google Play ; nous ne recevons ni ne conservons jamais de données de
         paiement.
       </li>
       <li>
-        <strong>Essais gratuits par voiture</strong> : depuis la version 1.33.0, les 4 essais gratuits valent par voiture, et pas seulement par téléphone : réinstaller l'Application ou changer de téléphone ne donne pas de nouveaux essais sur la même voiture. Pour cela, avant l'achat, quand vous connectez une voiture et quand vous utilisez un essai, l'Application envoie à notre script Google Apps Script une empreinte non réversible du numéro de châssis (un hachage SHA-256, différent de celui de l'Agenda ; jamais le VIN lui-même). Le script la transforme à nouveau avec une clé secrète et ne conserve que le résultat, avec le nombre d'essais utilisés sur cette voiture et les dates du premier et du dernier. Nous n'envoyons ni le code aléatoire des autres données, ni nom, e-mail, plaque, position GPS ou identifiants du téléphone. Cet envoi sert uniquement à faire fonctionner les essais gratuits (éviter qu'ils se répètent à l'infini) et ne dépend pas du partage des données anonymes ; avec Pro, ou si la voiture ne donne pas son numéro de châssis, rien n'est envoyé.
+        <strong>Essais gratuits par voiture</strong> : depuis la version 1.33.0, les 3 essais gratuits valent par voiture, et pas seulement par téléphone : réinstaller l'Application ou changer de téléphone ne donne pas de nouveaux essais sur la même voiture. Pour cela, avant l'achat, quand vous connectez une voiture et quand vous utilisez un essai, l'Application envoie à notre script Google Apps Script une empreinte non réversible du numéro de châssis (un hachage SHA-256, différent de celui de l'Agenda ; jamais le VIN lui-même). Le script la transforme à nouveau avec une clé secrète et ne conserve que le résultat, avec le nombre d'essais utilisés sur cette voiture et les dates du premier et du dernier. Nous n'envoyons ni le code aléatoire des autres données, ni nom, e-mail, plaque, position GPS ou identifiants du téléphone. Cet envoi sert uniquement à faire fonctionner les essais gratuits (éviter qu'ils se répètent à l'infini) et ne dépend pas du partage des données anonymes ; avec Pro, ou si la voiture ne donne pas son numéro de châssis, rien n'est envoyé.
       </li>
       <li>
         <strong>Analyses du moteur que vous choisissez d'envoyer</strong> :

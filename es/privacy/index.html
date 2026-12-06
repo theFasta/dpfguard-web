@@ -91,12 +91,12 @@
       </li>
       <li>
         <strong>Estado de la compra</strong>: si desbloqueas la versión
-        completa con una compra dentro de la App, el estado del desbloqueo y la fecha de compra que indica Google Play se guardan localmente en el dispositivo. Antes de la compra, la App cuenta también, en el dispositivo, cuántas de las 4 pruebas gratis del FAP se han usado. Los pagos los gestiona
+        completa con una compra dentro de la App, el estado del desbloqueo y la fecha de compra que indica Google Play se guardan localmente en el dispositivo. Antes de la compra, la App cuenta también, en el dispositivo, cuántas de las 3 pruebas gratis del FAP se han usado. Los pagos los gestiona
         íntegramente Google Play; nunca recibimos ni guardamos datos de
         pago.
       </li>
       <li>
-        <strong>Pruebas gratis por coche</strong>: desde la versión 1.33.0 las 4 pruebas gratis valen por coche, no solo por teléfono: quien reinstala la App o cambia de teléfono no recibe pruebas nuevas en el mismo coche. Para ello, antes de la compra, cuando conectas un coche y cuando usas una prueba, la App envía a nuestro script de Google Apps Script una huella no reversible del número de bastidor (un hash SHA-256, distinto del de la Agenda; nunca el VIN). El script la transforma de nuevo con una clave secreta y guarda solo el resultado, con el número de pruebas usadas en ese coche y las fechas de la primera y de la última. No enviamos el código aleatorio de los demás datos, ni nombre, email, matrícula, posición GPS o identificadores del teléfono. Este envío solo sirve para que funcionen las pruebas gratis (evitar que se repitan sin fin) y no depende de compartir los datos anónimos; con Pro, o si el coche no da su número de bastidor, no se envía nada.
+        <strong>Pruebas gratis por coche</strong>: desde la versión 1.33.0 las 3 pruebas gratis valen por coche, no solo por teléfono: quien reinstala la App o cambia de teléfono no recibe pruebas nuevas en el mismo coche. Para ello, antes de la compra, cuando conectas un coche y cuando usas una prueba, la App envía a nuestro script de Google Apps Script una huella no reversible del número de bastidor (un hash SHA-256, distinto del de la Agenda; nunca el VIN). El script la transforma de nuevo con una clave secreta y guarda solo el resultado, con el número de pruebas usadas en ese coche y las fechas de la primera y de la última. No enviamos el código aleatorio de los demás datos, ni nombre, email, matrícula, posición GPS o identificadores del teléfono. Este envío solo sirve para que funcionen las pruebas gratis (evitar que se repitan sin fin) y no depende de compartir los datos anónimos; con Pro, o si el coche no da su número de bastidor, no se envía nada.
       </li>
       <li>
         <strong>Escaneos del motor que decides enviar</strong>: para

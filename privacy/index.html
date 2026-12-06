@@ -90,11 +90,11 @@
       <li>
         <strong>Purchase status</strong> — if you unlock the full version
         through an in-app purchase, the unlock status and the purchase date given by Google Play are stored locally on
-        the device. Before the purchase, the App also counts on the device how many of the 4 free DPF trials have been used. Payments are handled entirely by Google Play; we never
+        the device. Before the purchase, the App also counts on the device how many of the 3 free DPF trials have been used. Payments are handled entirely by Google Play; we never
         receive or store any payment information.
       </li>
       <li>
-        <strong>Free trials per car</strong>: from version 1.33.0 the 4 free trials count per car, not only per phone: reinstalling the App or changing phone doesn't give new trials on the same car. For this, before the purchase, when you connect a car and when you use a trial, the App sends our Google Apps Script a non-reversible fingerprint of the vehicle identification number (a SHA-256 hash, different from the Planner's; never the VIN itself). The script transforms it again with a secret key and keeps only the result, with the number of trials used on that car and the dates of the first and the last one. We don't send the random code of the other data, nor name, email, plate, GPS position or phone identifiers. This only makes the free trials work (it keeps them from being repeated for ever) and doesn't depend on sharing the anonymous data; with Pro, or if the car doesn't give its VIN, nothing is sent.
+        <strong>Free trials per car</strong>: from version 1.33.0 the 3 free trials count per car, not only per phone: reinstalling the App or changing phone doesn't give new trials on the same car. For this, before the purchase, when you connect a car and when you use a trial, the App sends our Google Apps Script a non-reversible fingerprint of the vehicle identification number (a SHA-256 hash, different from the Planner's; never the VIN itself). The script transforms it again with a secret key and keeps only the result, with the number of trials used on that car and the dates of the first and the last one. We don't send the random code of the other data, nor name, email, plate, GPS position or phone identifiers. This only makes the free trials work (it keeps them from being repeated for ever) and doesn't depend on sharing the anonymous data; with Pro, or if the car doesn't give its VIN, nothing is sent.
       </li>
       <li>
         <strong>Engine scans you choose to send</strong> — to help us

@@ -91,11 +91,11 @@
       <li>
         <strong>Stato dell'acquisto</strong>: se sblocchi la versione
         completa con un acquisto in-app, lo stato dello sblocco e la data dell'acquisto comunicata da Google Play sono salvati
-        localmente sul dispositivo. Prima dell'acquisto l'App conta anche, sul dispositivo, quante delle 4 prove gratuite del FAP sono state usate. I pagamenti sono gestiti interamente da
+        localmente sul dispositivo. Prima dell'acquisto l'App conta anche, sul dispositivo, quante delle 3 prove gratuite del FAP sono state usate. I pagamenti sono gestiti interamente da
         Google Play; non riceviamo né conserviamo mai dati di pagamento.
       </li>
       <li>
-        <strong>Prove gratuite per auto</strong>: dalla versione 1.33.0 le 4 prove gratuite valgono per auto, non solo per telefono: chi reinstalla l'App o cambia telefono non riceve prove nuove sulla stessa auto. Per questo, prima dell'acquisto, quando colleghi un'auto e quando usi una prova l'App invia al nostro script Google Apps Script un'impronta non reversibile del numero di telaio (un hash SHA-256, diverso da quello dell'Agenda; mai il VIN stesso). Lo script la trasforma di nuovo con una chiave segreta e conserva solo il risultato, con il numero di prove usate su quell'auto e le date della prima e dell'ultima. Non inviamo il codice casuale degli altri dati, né nome, email, targa, posizione GPS o identificativi del telefono. Questo invio serve solo a far funzionare le prove gratuite (impedire che si ripetano all'infinito) e non dipende dalla condivisione dei dati anonimi; con Pro, o se l'auto non dà il numero di telaio, non parte niente.
+        <strong>Prove gratuite per auto</strong>: dalla versione 1.33.0 le 3 prove gratuite valgono per auto, non solo per telefono: chi reinstalla l'App o cambia telefono non riceve prove nuove sulla stessa auto. Per questo, prima dell'acquisto, quando colleghi un'auto e quando usi una prova l'App invia al nostro script Google Apps Script un'impronta non reversibile del numero di telaio (un hash SHA-256, diverso da quello dell'Agenda; mai il VIN stesso). Lo script la trasforma di nuovo con una chiave segreta e conserva solo il risultato, con il numero di prove usate su quell'auto e le date della prima e dell'ultima. Non inviamo il codice casuale degli altri dati, né nome, email, targa, posizione GPS o identificativi del telefono. Questo invio serve solo a far funzionare le prove gratuite (impedire che si ripetano all'infinito) e non dipende dalla condivisione dei dati anonimi; con Pro, o se l'auto non dà il numero di telaio, non parte niente.
       </li>
       <li>
         <strong>Scansioni del motore che scegli di inviarci</strong>: per
