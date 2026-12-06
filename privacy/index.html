@@ -34,7 +34,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 29 November 2026 (version 1.25.0; website visits)</p>
+    <p class="updated">Last updated: 6 December 2026 (version 1.33.0; free trials per car, car number in the regeneration data)</p>
 
     <p>
       DPF Guard ("the App") is an Android application that reads live OBD2
@@ -94,6 +94,9 @@
         receive or store any payment information.
       </li>
       <li>
+        <strong>Free trials per car</strong>: from version 1.33.0 the 4 free trials count per car, not only per phone: reinstalling the App or changing phone doesn't give new trials on the same car. For this, before the purchase, when you connect a car and when you use a trial, the App sends our Google Apps Script a non-reversible fingerprint of the vehicle identification number (a SHA-256 hash, different from the Planner's; never the VIN itself). The script transforms it again with a secret key and keeps only the result, with the number of trials used on that car and the dates of the first and the last one. We don't send the random code of the other data, nor name, email, plate, GPS position or phone identifiers. This only makes the free trials work (it keeps them from being repeated for ever) and doesn't depend on sharing the anonymous data; with Pro, or if the car doesn't give its VIN, nothing is sent.
+      </li>
+      <li>
         <strong>Engine scans you choose to send</strong> — to help us
         support a new engine, you can have the App scan your car's engine
         control unit (which codes it answers to and with which values) and
@@ -116,7 +119,7 @@
         <strong>"What car do you drive?" (optional)</strong>: the App asks you, once, whether you want to tell us your car and your country and city. You can answer, postpone or say no, and change your answer from Info. If you answer, we send: make and model, year, country and city as you write them, the engine chosen in the App, the language and country set on the phone, the App version, which standard particulate filter data the connected car declares (only the list, never the values: it tells us on which cars we could read the DPF without a dedicated profile) and a random code created by the App (only used to replace your answer if you change it, instead of counting it twice; it is not linked to the phone or to you). We do not send your name, email, number plate, chassis number (VIN), GPS position or any phone identifier. Answers go to a private Google Sheet in our account, through Google Apps Script; we use them only for internal statistics (which cars and countries the App is used in) and never share them with anyone. If your phone is in a language the App isn't translated into, in the same form (or from Info) you can also tell us whether you'd like the App in that language and whether you can help review the translation: we send these two answers with the phone's language and country, the App version and the same random code. If you want to help with the translation, the App offers to write us an email: you send it yourself, only if you want.
       </li>
       <li>
-        <strong>Regeneration data (optional, off until you turn it on)</strong>: after the first regeneration the App records, it asks you once whether you want to share the data of your regenerations anonymously. Nothing is sent unless you tap "Share", and you can stop at any time in Settings → "Anonymous data". If you turn it on, for each regeneration (including those already saved) we send: the engine chosen in the App, the day and hour it started, how long it lasted, the soot before and after, the km since the previous one, whether it was completed or interrupted, the App version, the language and country set on the phone, and the same random code as "What car do you drive?" (it groups the regenerations of the same phone; it is not linked to the phone or to you). We do not send name, email, number plate, chassis number (VIN), GPS position or phone identifiers. The data goes to a private Google Sheet in our account through Google Apps Script, and we use it only to improve the App and fine-tune it for each engine (for example the soot level at which an engine regenerates and how often); we never sell it or give it to anyone.
+        <strong>Regeneration data (optional, off until you turn it on)</strong>: after the first regeneration the App records, it asks you once whether you want to share the data of your regenerations anonymously. Nothing is sent unless you tap "Share", and you can stop at any time in Settings → "Anonymous data". If you turn it on, for each regeneration (including those already saved) we send: the engine chosen in the App, the day and hour it started, how long it lasted, the soot before and after, the km since the previous one, whether it was completed or interrupted, the App version, the language and country set on the phone, and the same random code as "What car do you drive?" (it groups the regenerations of the same phone; it is not linked to the phone or to you). We do not send name, email, number plate, chassis number (VIN), GPS position or phone identifiers. The data goes to a private Google Sheet in our account through Google Apps Script, and we use it only to improve the App and fine-tune it for each engine (for example the soot level at which an engine regenerates and how often); we never sell it or give it to anyone. From version 1.33.0 we also send the car's number on that phone (1, 2, 3…, given by the App at the first regeneration sent for each car; never the VIN), to tell apart the regenerations of different cars.
       </li>
       <li>
         <strong>Engine technical data (same choice as the regeneration data)</strong>: with the same sharing, which the App also offers to "Other engine" users after a couple of days of use, the App can send a technical summary for each drive: the engine chosen, day and hour of the start, duration and km driven, which standard data the car declares, the highest catalyst temperature and the highest DPF pressure, the ECU values that grow with the km, the ECU identification numbers (calibration id, name, part, hardware and software numbers; never the vehicle identification number nor the ECU serial number), the App version, the phone's language and country and the same random code. They help us understand the engines the App doesn't know yet and improve the ones it knows. Same sheet, same rules: no name, email, plate, VIN, GPS position or phone identifiers; we don't sell them or give them to anyone.
@@ -209,6 +212,10 @@
     </p>
     <p>
       Answers to "What car do you drive?" stay in our sheet as long as they are useful for statistics. They are anonymous, so we cannot link them to you; if you want one deleted, write to <a href="mailto:support@dpfguard.it">support@dpfguard.it</a> with the car, city and day you sent it and we will look for it. The regeneration data stays there as long as it helps to improve the App. To have it deleted, write to us with the anonymous code shown in Settings → "Anonymous data" (visible while sharing is on), then turn sharing off: we delete every row with that code.
+    </p>
+
+    <p>
+      The car fingerprints used for the free trials stay in the sheet as long as the free trials exist; they are linked neither to you nor to the other data. To have your car's one deleted, write us its VIN: we compute the fingerprint, delete the row and don't keep the VIN.
     </p>
 
     <h2>6. Children's privacy</h2>

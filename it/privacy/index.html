@@ -34,7 +34,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Informativa sulla privacy</h1>
-    <p class="updated">Ultimo aggiornamento: 29 novembre 2026 (versione 1.25.0; visite al sito)</p>
+    <p class="updated">Ultimo aggiornamento: 6 dicembre 2026 (versione 1.33.0; prove gratuite per auto, numero dell'auto nei dati delle rigenerazioni)</p>
 
     <p>
       DPF Guard ("l'App") è un'applicazione Android che legge in tempo reale
@@ -95,6 +95,9 @@
         Google Play; non riceviamo né conserviamo mai dati di pagamento.
       </li>
       <li>
+        <strong>Prove gratuite per auto</strong>: dalla versione 1.33.0 le 4 prove gratuite valgono per auto, non solo per telefono: chi reinstalla l'App o cambia telefono non riceve prove nuove sulla stessa auto. Per questo, prima dell'acquisto, quando colleghi un'auto e quando usi una prova l'App invia al nostro script Google Apps Script un'impronta non reversibile del numero di telaio (un hash SHA-256, diverso da quello dell'Agenda; mai il VIN stesso). Lo script la trasforma di nuovo con una chiave segreta e conserva solo il risultato, con il numero di prove usate su quell'auto e le date della prima e dell'ultima. Non inviamo il codice casuale degli altri dati, né nome, email, targa, posizione GPS o identificativi del telefono. Questo invio serve solo a far funzionare le prove gratuite (impedire che si ripetano all'infinito) e non dipende dalla condivisione dei dati anonimi; con Pro, o se l'auto non dà il numero di telaio, non parte niente.
+      </li>
+      <li>
         <strong>Scansioni del motore che scegli di inviarci</strong>: per
         aiutarci a supportare un motore nuovo, puoi far scansionare all'App
         la centralina motore della tua auto (a quali codici risponde e con
@@ -117,7 +120,7 @@
         <strong>«Che auto hai?» (facoltativo)</strong>: l'App ti chiede, una volta, se vuoi dirci che auto hai e in che paese e città. Puoi rispondere, rimandare o dire di no, e cambiare la risposta da Info. Se rispondi, inviamo: marca e modello, anno, paese e città come li scrivi tu, il motore scelto nell'App, la lingua e il paese impostati sul telefono, la versione dell'App, quali dati standard del filtro antiparticolato dichiara l'auto collegata (solo l'elenco, mai i valori: serve a capire su quali auto potremmo leggere il FAP senza un profilo apposito) e un codice casuale creato dall'App (serve solo a sostituire la tua risposta se la cambi, invece di contarla due volte; non è legato al telefono né a te). Non inviamo nome, email, targa, numero di telaio, posizione GPS né identificativi del telefono. Le risposte vanno in un foglio Google privato del nostro account, tramite Google Apps Script; le usiamo solo per statistiche interne (su quali auto e in quali paesi si usa l'App) e non le divulghiamo a nessuno. Se il telefono è in una lingua in cui l'App non è tradotta, nello stesso modulo (o da Info) puoi anche dirci se la vorresti in quella lingua e se puoi aiutare a rivedere la traduzione: inviamo queste due risposte con la lingua e il paese del telefono, la versione dell'App e lo stesso codice casuale. Se vuoi aiutarci con la traduzione, l'App ti propone di scriverci una email: la mandi tu, solo se vuoi.
       </li>
       <li>
-        <strong>Dati delle rigenerazioni (facoltativo, spento finché non lo attivi)</strong>: dopo la prima rigenerazione registrata, l'App ti chiede una volta se vuoi condividere in forma anonima i dati delle tue rigenerazioni. Non parte niente se non tocchi "Condividi", e puoi smettere quando vuoi da Impostazioni → "Dati anonimi". Se lo attivi, per ogni rigenerazione (anche quelle già salvate) inviamo: il motore scelto nell'App, giorno e ora di inizio, la durata, la fuliggine prima e dopo, i km dalla precedente, se è finita o si è interrotta, la versione dell'App, la lingua e il paese impostati sul telefono e lo stesso codice casuale di "Che auto hai?" (serve a tenere insieme le rigenerazioni dello stesso telefono; non è legato al telefono né a te). Non inviamo nome, email, targa, numero di telaio (VIN), posizione GPS né identificativi del telefono. I dati vanno in un foglio Google privato del nostro account, tramite Google Apps Script, e li usiamo solo per migliorare l'App e regolarla su ogni motore (per esempio a che livello di fuliggine rigenera un motore e ogni quanto); non li vendiamo e non li cediamo a nessuno.
+        <strong>Dati delle rigenerazioni (facoltativo, spento finché non lo attivi)</strong>: dopo la prima rigenerazione registrata, l'App ti chiede una volta se vuoi condividere in forma anonima i dati delle tue rigenerazioni. Non parte niente se non tocchi "Condividi", e puoi smettere quando vuoi da Impostazioni → "Dati anonimi". Se lo attivi, per ogni rigenerazione (anche quelle già salvate) inviamo: il motore scelto nell'App, giorno e ora di inizio, la durata, la fuliggine prima e dopo, i km dalla precedente, se è finita o si è interrotta, la versione dell'App, la lingua e il paese impostati sul telefono e lo stesso codice casuale di "Che auto hai?" (serve a tenere insieme le rigenerazioni dello stesso telefono; non è legato al telefono né a te). Non inviamo nome, email, targa, numero di telaio (VIN), posizione GPS né identificativi del telefono. I dati vanno in un foglio Google privato del nostro account, tramite Google Apps Script, e li usiamo solo per migliorare l'App e regolarla su ogni motore (per esempio a che livello di fuliggine rigenera un motore e ogni quanto); non li vendiamo e non li cediamo a nessuno. Dalla versione 1.33.0 inviamo anche il numero dell'auto su quel telefono (1, 2, 3…, dato dall'App alla prima rigenerazione inviata di ogni auto; mai il numero di telaio), per separare le rigenerazioni di auto diverse.
       </li>
       <li>
         <strong>Dati tecnici del motore (stessa scelta dei dati delle rigenerazioni)</strong>: con la stessa condivisione, che l'App propone anche a chi usa "Altro motore" dopo un paio di giorni di uso, l'App può inviare per ogni giro un riepilogo tecnico: il motore scelto, giorno e ora di inizio, durata e km percorsi, quali dati standard l'auto dichiara, la temperatura massima del catalizzatore e la pressione massima del FAP, i valori della centralina che crescono con i km, i numeri di identificazione della centralina (codice di calibrazione, nome, numero di ricambio, hardware e software; mai il numero di telaio né il numero di serie della centralina), la versione dell'App, la lingua e il paese del telefono e lo stesso codice casuale. Servono a capire i motori che l'App non conosce ancora e a migliorare quelli che conosce. Stesso foglio, stesse regole: niente nome, email, targa, VIN, posizione GPS né identificativi del telefono; non li vendiamo e non li cediamo a nessuno.
@@ -210,6 +213,10 @@
     </p>
     <p>
       Le risposte a «Che auto hai?» restano nel nostro foglio finché servono per le statistiche. Sono anonime, quindi non possiamo collegarle a te; se vuoi farne cancellare una, scrivici a <a href="mailto:support@dpfguard.it">support@dpfguard.it</a> con auto, città e giorno dell'invio e la cerchiamo. I dati delle rigenerazioni restano lì finché servono a migliorare l'App. Per farli cancellare, scrivici il codice anonimo che vedi in Impostazioni → "Dati anonimi" (visibile mentre la condivisione è attiva), poi spegni la condivisione: cancelliamo tutte le righe con quel codice.
+    </p>
+
+    <p>
+      Le impronte delle auto usate per le prove gratuite restano nel foglio finché le prove gratuite esistono; non sono collegate a te né agli altri dati. Se vuoi far cancellare quella della tua auto, scrivici il numero di telaio: calcoliamo l'impronta, cancelliamo la riga e non conserviamo il VIN.
     </p>
 
     <h2>6. Minori</h2>
