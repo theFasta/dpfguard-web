@@ -28,6 +28,7 @@
     if (!a) return;
     var h = a.getAttribute('href') || '';
     if (h.indexOf('play.google.com') !== -1) hit('store');
+    else if (h.indexOf('mailto:') === 0 && a.hasAttribute('data-ios')) hit('ios');
     else if (h.indexOf('mailto:') === 0 && a.hasAttribute('data-notify')) hit('notify');
     else if (h.indexOf('mailto:') === 0 && h.indexOf('support@') !== -1) hit('tester');
   });

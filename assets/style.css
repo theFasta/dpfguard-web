@@ -349,3 +349,6 @@ footer.site .foot-note { max-width: 640px; margin: 0 auto 10px; line-height: 1.5
 .legal strong { color: var(--text); }
 .legal ul { padding-left: 20px; }
 .legal a { color: var(--red-light); }
+
+.ios-note { margin: 14px 0 0; font-size: 15px; }
+.ios-note a { color: var(--text-2); text-decoration: underline; }
