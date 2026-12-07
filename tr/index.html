@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPF Guard — Gerçek zamanlı DPF takibi</title>
+<meta name="description" content="DPF Guard, dizel motorunun partikül filtresini OBD2 üzerinden takip eder: rejenerasyon durumu, is miktarı, sıcaklık ve daha fazlası, gerçek zamanlı. Renault/Dacia/Nissan/Mercedes 1.5 dCi/CDI, Mercedes 2.1 CDI, Renault 1.6 dCi ve Fiat 1.3 MultiJet motorlarında DPF takibi; her OBD2 araçta motor verileri ve arıza kodları ücretsiz.">
+<meta property="og:title" content="DPF Guard">
+<meta property="og:description" content="Dizel partikül filtreni ve rejenerasyonu gerçek zamanlı takip et.">
+<meta property="og:image" content="/assets/feature_graphic_en.png">
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/cerca.js" defer></script>
+<link rel="alternate" hreflang="it" href="https://dpfguard.it/">
+<link rel="alternate" hreflang="en" href="https://dpfguard.it/en/">
+<link rel="alternate" hreflang="fr" href="https://dpfguard.it/fr/">
+<link rel="alternate" hreflang="de" href="https://dpfguard.it/de/">
+<link rel="alternate" hreflang="es" href="https://dpfguard.it/es/">
+<link rel="alternate" hreflang="ro" href="https://dpfguard.it/ro/">
+<link rel="alternate" hreflang="pl" href="https://dpfguard.it/pl/">
+<link rel="alternate" hreflang="el" href="https://dpfguard.it/el/">
+<link rel="alternate" hreflang="uk" href="https://dpfguard.it/uk/">
+<link rel="alternate" hreflang="tr" href="https://dpfguard.it/tr/">
+<link rel="alternate" hreflang="x-default" href="https://dpfguard.it/">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/tr/">
+      <img src="/assets/icon.png" alt="">
+      DPF Guard
+    </a>
+    <nav class="lang-switch">
+      <a href="/">IT</a>
+      <a href="/en/">EN</a>
+      <a href="/fr/">FR</a>
+      <a href="/de/">DE</a>
+      <a href="/es/">ES</a>
+      <a href="/ro/">RO</a>
+      <a href="/pl/">PL</a>
+      <a href="/el/">EL</a>
+      <a href="/uk/">UK</a>
+      <a href="/tr/" class="active">TR</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <img class="icon" src="/assets/icon.png" alt="DPF Guard">
+    <h1>DPF Guard</h1>
+    <div class="accent-rule"></div>
+    <p class="sub">
+      Dizel motorunun partikül filtresini (DPF) ve rejenerasyonunu
+      gerçek zamanlı olarak, doğrudan telefonundan takip et.
+    </p>
+    <p class="notice"><strong>Yüklemeden önce: neler gerekir</strong><span>1. Bir <b>OBD2 Bluetooth adaptörü</b>: aracın soketine, genellikle direksiyonun altına takılan küçük bir fiş. Adaptör olmadan uygulama aracını okuyamaz (yalnızca Ajanda çalışır).</span><span>2. DPF için şu dizel motorlardan biri (emin değilsen ruhsattaki motor hacmine bak):</span><span><b>1.5 dCi (1461 cc)</b>: Dacia Duster, Sandero, Logan · Renault Clio, Mégane, Kangoo, Captur · Nissan Micra, Note, Qashqai, Juke · yalnızca 1.5 motorlu Mercedes A, B, CLA, GLA 180 CDI/d, Citan. Ayrıca Duster II, Mégane IV, Qashqai'de 1.5 Blue dCi; Clio V, Captur II henüz değil</span><span><b>Mercedes 2.1 CDI (2143 cc)</b>: GLC 220d/250d · C Serisi W205 220-250 BlueTEC/d · GLK · ML 250 · CLS · SLK · Vito, Viano, V Serisi, Sprinter · Infiniti Q50 ve Q30 2.2d · Jeep Compass ve Patriot 2.2 CRD. 2016 bir GLC 250d'de test edildi. Mercedes A, B, CLA ve GLA (1.8 ve 2.1), C Serisi W204 ve E Serisi W212 henüz çalışmıyor.</span><span>2016'dan itibaren <b>Renault 1.6 dCi (1598 cc)</b>: Trafic III (ayrıca Trafic II 2.0 dCi, 1995 cc) · Mégane IV, Scénic IV · Kadjar · Talisman · Nissan Qashqai, X-Trail (2019'dan itibaren 1.7 dCi, 1749 cc de), NV300 · Opel Vivaro · Fiat Talento. 2019 bir Trafic III'te ve 2019 bir Qashqai 1.7'de test edildi.</span><span>2015'ten itibaren Euro 6 <b>Fiat 1.3 MultiJet 95 HP (1248 cc)</b>: Lancia Ypsilon · Fiat Panda, 500, Punto. Lancia Ypsilon'da test edildi.</span><span>3. 2008 veya daha yeni bir araç.</span><span>Motor verileri, arıza kodları ve Ajanda: <b>uyumlu her araçta ücretsiz</b>. Motorun henüz yok mu? <a href="#tester">Test kullanıcısı ol</a>.</span></p>
+    <div class="car-search" id="car-search">
+      <label for="car-q">Aracını bul</label>
+      <input id="car-q" type="search" autocomplete="off" placeholder="Örn. Qashqai, Duster, C 220">
+      <div class="car-result" aria-live="polite"></div>
+    </div>
+    <div class="btn-row">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=it.dpfguard.app">
+        <img src="/assets/google-play-badge-tr.png" alt="Google Play'den alın">
+      </a>
+      <a class="btn ghost" href="#parameters">Parametrelere bak</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="screens">
+      <div class="screen">
+        <img src="/assets/screens/en/fap_normale.png" alt="Normal durumda DPF sekmesi" width="720" height="1280" loading="lazy">
+        <p>Normal durum</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/fap_regen.png" alt="Rejenerasyon sırasında DPF sekmesi" width="720" height="1280" loading="lazy">
+        <p>Rejenerasyon sürüyor</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/motore.png" alt="Standart OBD2 verileriyle Motor sekmesi" width="720" height="1280" loading="lazy">
+        <p>Motor sekmesi</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/diagnostica.png" alt="Arıza lambası ve arıza kodlarıyla Teşhis sekmesi" width="720" height="1280" loading="lazy">
+        <p>Teşhis sekmesi</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Neden DPF Guard</h2>
+    <p class="lead">
+      Kısa yolculuklar ve çoğunlukla şehir içi sürüş, partikül filtresinin
+      rejenere olmasını zorlaştırır; şehirde en sık görülen koşullar da
+      tam olarak bunlardır. DPF Guard sen sürerken DPF'ne ne olduğunu
+      gösterir; böylece biraz daha uzun bir sürüşün yeteceğini, sırf
+      öğrenmek için servise gitmeden bilirsin.
+    </p>
+  </div>
+</section>
+
+<section id="parameters">
+  <div class="wrap">
+    <h2>Takip edilen parametreler</h2>
+    <p class="lead">
+      Motor kontrol ünitesinden OBD2 üzerinden doğrudan okunur, sürerken
+      gerçek zamanlı güncellenir.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Rejenerasyon durumu</h3>
+        <p>DPF'nin rejenere olup olmadığını anında gör: aktif, ECU filtreyi temizlerken; ya da pasif, DPF sıcak ve is azalırken.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>İs miktarı</h3>
+        <p>Filtrede ne kadar is biriktiği; aracının rejenerasyonlarına uyum sağlayan bir çubukla: yüzde ve bir sonrakine tahmini km.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>DPF sıcaklığı</h3>
+        <p>Sürüş sırasında ve rejenerasyonda filtre sıcaklığı.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Fark basıncı</h3>
+        <p>Filtrenin ne kadar tıkalı olduğunun temel göstergesi.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Rejenerasyon sonucu</h3>
+        <p>Son rejenerasyondan sonra kalan is ve başarısız denemeler; böylece tamamlanmayan bir döngüyü erkenden fark edersin.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Rejenerasyon geçmişi</h3>
+        <p>Son rejenerasyon her zaman DPF durumunun altında, sürmekte olan için bir sayaçla; uygulamanın gördüklerinin listesi, yarıda kalanlar dahil.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Son rejenerasyondan beri mesafe</h3>
+        <p>Uygulama tarafından araç kilometre sayacından, uygulama bağlıyken algılanan ilk rejenerasyondan itibaren sayılır.</p>
+      </div>
+      <div class="card">
+        <div class="dot"></div>
+        <h3>Toplam km ve daha fazlası</h3>
+        <p>Toplam araç kilometresi, hız, soğutma suyu sıcaklığı ve akü gerilimi; küçük kartlardan bir sırada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="obd2">
+  <div class="wrap">
+    <h2>Her araç için ücretsiz</h2>
+    <p class="lead">
+      Motorun henüz DPF takibi için desteklenmiyor olsa bile DPF Guard, her aracın sağlaması gereken standart OBD2 verilerini okur. Satın alma gerekmez.
+    </p>
+    <div class="compat-grid">
+      <div class="compat">
+        <h3>Motor verileri</h3>
+        <p>Devir, hız, soğutma suyu ve yağ sıcaklığı, emme havası, rail basıncı, akü gerilimi ve daha fazlası: yalnızca aracının desteklediğini bildirdiği parametreler gösterilir.</p>
+      </div>
+      <div class="compat">
+        <h3>Motor arıza kodları</h3>
+        <p>Motor arıza lambası ve kayıtlı, bekleyen ve kalıcı arıza kodları, açıklamasıyla. DPF kodları için ne yapılacağı da. Yalnızca okuma: bir arızayı gizleyecek silme yok.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="agenda">
+  <div class="wrap">
+    <h2>Ajanda: aracının tarihleri</h2>
+    <p class="lead">
+      Bakım, yağ, filtreler, triger kayışı, sigorta, vergi, muayene: DPF Guard zamanı gelince hatırlatır; her araç için, adaptör olmadan bile.
+    </p>
+    <div class="compat-grid">
+      <div class="compat">
+        <h3>Tarihe, km'ye ya da ikisine göre</h3>
+        <p>Hangisi önce gelirse. Tekrarlanan hatırlatıcılar işin tarihinden ve km'sinden kendiliğinden yeniden başlar, geçmiş de yaptıklarını tutar.</p>
+      </div>
+      <div class="compat">
+        <h3>Sabah bildirimleri</h3>
+        <p>Bir tarih yaklaşınca ve günü geldiğinde, uygulama kapalıyken bile bir hatırlatma. Unutamayacakların için: "Yapılana kadar hatırlat".</p>
+      </div>
+      <div class="compat">
+        <h3>Araçtan kilometre (Pro)</h3>
+        <p>Adaptör bağlıyken kilometre, araç veriyorsa kendiliğinden güncellenir; yoksa elle girersin. Birden fazla araçta her biri adaptörü taktığında tanınır.</p>
+      </div>
+    </div>
+    <p class="lead" style="margin-top: 24px">1 araç ve 2 hatırlatıcıyla ücretsiz; DPF Guard Pro sınırsız araç ve hatırlatıcı ekler.</p>
+    <div class="screens" style="margin-top: 32px; max-width: 700px">
+      <div class="screen">
+        <img src="/assets/screens/en/agenda.png" alt="Aciliyete göre hatırlatıcı listesi" width="720" height="1280" loading="lazy">
+        <p>Aciliyete göre hatırlatıcılar</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/agenda_nuova.png" alt="Şablonlarla yeni hatırlatıcı" width="720" height="1280" loading="lazy">
+        <p>Şablondan yeni hatırlatıcı</p>
+      </div>
+      <div class="screen">
+        <img src="/assets/screens/en/agenda_fatto.png" alt="Araçtan okunan kilometreyle yapıldı olarak işaretle" width="720" height="1280" loading="lazy">
+        <p>Yapıldı olarak işaretle</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Nasıl çalışır</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Adaptörü bağla</h3>
+        <p>Adaptörü direksiyonun altındaki sokete tak ve ilk seferde telefonunla Bluetooth üzerinden eşleştir.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Uygulamayı aç</h3>
+        <p>DPF Guard son adaptörüne kendiliğinden yeniden bağlanır ve verileri doğrudan araçtan okur; servis cihazı gerekmez. Play Store'lu Android araç multimedya sistemlerinde de çalışır (Android Auto değil): DPF gösterge ekranında, telefon gerekmeden.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Bilerek sür</h3>
+        <p>DPF rejenere olmaya başladığında, telefon cebindeyken ve ekran kapalıyken bile net duyulan bir alarm çalar. Filtre neredeyse dolunca da önceden uyarır; böylece sabit hızda bir sürüş yapabilirsin.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="compat-grid">
+      <div class="compat">
+        <h3>Hangi adaptör</h3>
+        <p>
+          İnternette satılan türden bir OBD2 Bluetooth adaptörü gerekir (<strong>ELM327</strong> diye ara). <strong>vLinker</strong> ve <strong>Vgate iCar</strong> ile test ettik; diğerleri de genellikle çalışır ama bazı ucuz modeller daha az güvenilirdir.
+        </p>
+      </div>
+      <div class="compat">
+        <h3>Uyumlu motorlar</h3>
+        <p>
+          DPF takibi <strong>1.5 dCi</strong>'de (Renault, Dacia, Nissan ve 1.5 motorlu Mercedes 180) çalışır, Dacia Duster ve Mercedes A 180 CDI'da test edildi; <strong>Mercedes 2.1 CDI</strong>'de, 2016 bir GLC 250d'de test edildi. Ayrıca 2016'dan itibaren <strong>Renault 1.6 dCi</strong>'de, 2019 bir Trafic III'te test edildi; 2019'dan itibaren <strong>Nissan 1.7 dCi</strong>'de (Qashqai, X-Trail), 2019 bir Qashqai'de test edildi; ve 2015'ten itibaren Euro 6 <strong>Fiat 1.3 MultiJet</strong>'te (Lancia Ypsilon, Fiat Panda, 500, Punto), Lancia Ypsilon'da test edildi. 2008 veya daha yeni bir araç gerekir: uygulamanın Motor sekmesinde veri görüyorsan aracın çalışıyor. Satın almadan önce DPF bölümünü ücretsiz de deneyebilirsin. Aracın DPF verilerini göndermiyorsa uygulama bunu deneme sırasında söyler. Daha fazla dizel motor yolda.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tester">
+  <div class="wrap">
+    <h2>Motorun henüz desteklenmiyor mu? Test kullanıcısı ol</h2>
+    <p class="lead">Yeni dizel motorları onları kullananların yardımıyla ekliyoruz. Peugeot/Citroën 1.6 HDi/BlueHDi ve 2.0 HDi üzerinde çalışıyoruz bile.</p>
+    <p class="lead">Sana bir test sürümü göndeririz: adaptörünle birkaç yolculuk yap ve uygulamanın kişisel bilgi olmadan dışa aktardığı verileri bize gönder. Aracın, yılı, motoru ve adaptörünle bize yaz. Ya da uygulamada aracını ara ve "Aracım desteklenince bana haber ver"e dokun.</p>
+    <div class="btn-row">
+      <a class="btn primary" href="mailto:support@dpfguard.it?subject=Test%20kullan%C4%B1c%C4%B1s%C4%B1%20olmak%20istiyorum&amp;body=Ara%C3%A7%3A%0AY%C4%B1l%3A%0AMotor%20%28biliyorsan%29%3A%0AOBD2%20adapt%C3%B6r%C3%BC%3A%0A">Test kullanıcısı ol</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>İletişim</h2>
+    <div class="contact-grid">
+      <div class="compat">
+        <h3>Destek</h3>
+        <p>Adaptöre bağlanma sorunları ya da yanlış görünen değerler.</p>
+        <a class="mail" href="mailto:support@dpfguard.it">support@dpfguard.it</a>
+      </div>
+      <div class="compat">
+        <h3>Geri bildirim</h3>
+        <p>Fikirler, yeni özellikler, desteklenecek motorlar.</p>
+        <a class="mail" href="mailto:feedback@dpfguard.it">feedback@dpfguard.it</a>
+      </div>
+      <div class="compat">
+        <h3>Bilgi</h3>
+        <p>Diğer her şey.</p>
+        <a class="mail" href="mailto:info@dpfguard.it">info@dpfguard.it</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <p>Motor verileri, arıza kodları ve Ajanda (1 araç ve 2 hatırlatıcı) her araç için ücretsiz. DPF Guard Pro tek seferlik bir satın almadır: sınırsız DPF takibi (önce 3 kez, her biri 3 dakika ücretsiz dene), sınırsız araç ve hatırlatıcı, araçtan okunan kilometre. DPF'yi zaten açtın mı? Pro zaten senin. Abonelik yok, reklam yok, hesap yok.</p>
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=it.dpfguard.app">
+      <img src="/assets/google-play-badge-tr.png" alt="Google Play'den alın">
+    </a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="/tr/privacy/">Gizlilik politikası</a>
+      <a href="#contact">İletişim</a>
+    </div>
+    <p class="foot-note">DPF Guard, Renault, Dacia, Nissan, Mercedes-Benz, Fiat veya başka bir üreticiyle bağlantılı değildir ve onlar tarafından onaylanmamıştır. Marka adları sahiplerine aittir ve yalnızca uyumluluğu belirtmek için kullanılır. Türkçe çeviri henüz anadili Türkçe olan biri tarafından kontrol edilmedi.</p>
+    © 2026 DPF Guard
+  </div>
+</footer>
+
+</body>
+</html>

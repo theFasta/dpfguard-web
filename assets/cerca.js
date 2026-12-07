@@ -74,7 +74,11 @@
     uk: {ok: 'Так, DPF працює', soon: 'Поки ні: ми над цим працюємо', tester: 'Стань тестувальником',
       cc: 'об\'єм', several: 'Ця назва є з кількома двигунами: подивися об\'єм двигуна в техпаспорті (поле P.1).',
       none: 'Ми його ще не знаємо. З "Інший двигун" дані двигуна і коди помилок безкоштовні.',
-      notify: 'Повідомте мене', more: 'та інші'}
+      notify: 'Повідомте мене', more: 'та інші'},
+    tr: {ok: 'Evet, DPF çalışıyor', soon: 'Henüz değil: üzerinde çalışıyoruz', tester: 'Test kullanıcısı ol',
+      cc: 'motor hacmi', several: 'Bu ad birden fazla motorla var: ruhsattaki motor hacmine bak.',
+      none: 'Henüz tanımıyoruz. "Başka motor" ile motor verileri ve arıza kodları ücretsiz.',
+      notify: 'Bana haber ver', more: 've diğerleri'}
   }[LANG] || null;
   var MAIL = {
     it: ['Avvisami: ', 'Avvisatemi quando DPF Guard controllerà il FAP della mia auto.\n\nMarca e modello: '],
@@ -85,7 +89,8 @@
     ro: ['Anunță-mă: ', 'Anunțați-mă când DPF Guard va monitoriza DPF-ul mașinii mele.\n\nMarcă și model: '],
     pl: ['Powiadom mnie: ', 'Dajcie znać, gdy DPF Guard będzie monitorować DPF mojego auta.\n\nMarka i model: '],
     el: ['Ειδοποίησέ με: ', 'Ειδοποιήστε με όταν το DPF Guard θα παρακολουθεί το DPF του αυτοκινήτου μου.\n\nΜάρκα και μοντέλο: '],
-    uk: ['Повідомте мене: ', 'Повідомте мене, коли DPF Guard контролюватиме DPF мого авто.\n\nМарка і модель: ']
+    uk: ['Повідомте мене: ', 'Повідомте мене, коли DPF Guard контролюватиме DPF мого авто.\n\nМарка і модель: '],
+    tr: ['Haber ver: ', 'DPF Guard aracımın DPF\'sini takip etmeye başladığında lütfen bana haber verin.\n\nMarka ve model: ']
   }[LANG];
   if (!T) return;
 
