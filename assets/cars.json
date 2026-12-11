@@ -129,6 +129,16 @@
     "C 180 / 200 / 220 / 250 CDI (W204)",
     "E 200 / 220 / 250 CDI / BlueTEC (W212, C207)"
    ]
+  },
+  {
+   "status": "ok",
+   "engine": "1.6 MultiJet",
+   "cc": "1598",
+   "maker": "Jeep",
+   "keywords": "multijet renegade",
+   "cars": [
+    "Jeep Renegade 1.6 MultiJet 120 CV"
+   ]
   }
  ]
 }
