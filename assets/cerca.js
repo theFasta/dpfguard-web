@@ -13,6 +13,7 @@
     var p = location.pathname;
     if (p.indexOf('/privacy') !== -1) return 'privacy';
     if (p.indexOf('/tester') !== -1) return 'tester';
+    if (p.indexOf('/fap/') !== -1) return 'modello';
     return 'home';
   }
   function hit(event) {
