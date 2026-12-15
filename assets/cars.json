@@ -134,6 +134,20 @@
    ]
   },
   {
+   "status": "ok",
+   "engine": "1.9 CDTI",
+   "cc": "1910",
+   "maker": "Opel / Vauxhall",
+   "keywords": "cdti cdi z19dt",
+   "cars": [
+    "Opel Zafira B 1.9 CDTI (2005-2010)",
+    "Opel Astra H 1.9 CDTI (2005-2010)",
+    "Opel Vectra C 1.9 CDTI (2004-2008)",
+    "Opel Signum 1.9 CDTI (2004-2008)",
+    "Vauxhall Zafira / Astra / Vectra / Signum 1.9 CDTi"
+   ]
+  },
+  {
    "status": "soon",
    "engine": "1.8 / 2.1 CDI",
    "cc": "1796 / 2143",
