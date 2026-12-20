@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Zuletzt aktualisiert: 18. Dezember 2026 (Version 1.42.0; Standarddaten des AdBlue-Systems in den Fahrtzusammenfassungen; bereits gesehene Fehlercodes)</p>
+    <p class="updated">Zuletzt aktualisiert: 20. Dezember 2026 (Version 1.43.0; anonyme tägliche Zählung)</p>
 
     <p>
       DPF Guard („die App“) ist eine Android-Anwendung, die über einen
@@ -49,7 +49,7 @@
 
     <h2>1. Welche Daten wir erheben</h2>
     <p>
-      Die App erhebt keine personenbezogenen Daten. Nichts von dem, was sie liest oder speichert, wird an uns oder einen Server von uns gesendet, außer du entscheidest dich, es uns zu schicken: per E-Mail (siehe „Motorscans, die du uns schicken möchtest“) oder mit dem freiwilligen Formular „Welches Auto fährst du?“ (siehe unten), oder indem du die Daten deiner Regenerationen anonym teilst, wenn du das einschaltest. Im Einzelnen:
+      Die App erhebt keine personenbezogenen Daten. Nichts von dem, was sie liest oder speichert, wird an uns oder einen Server von uns gesendet, außer du entscheidest dich, es uns zu schicken: per E-Mail (siehe „Motorscans, die du uns schicken möchtest“) oder mit dem freiwilligen Formular „Welches Auto fährst du?“ (siehe unten), oder indem du die Daten deiner Regenerationen anonym teilst, wenn du das einschaltest. Eine Ausnahme ist eine anonyme tägliche Zählung ohne jeden Code, der dich identifiziert (siehe „Anonyme tägliche Zählung“): Sie dient nur dazu, zu wissen, wie viele Menschen die App nutzen und auf welchen Motoren. Im Einzelnen:
     </p>
     <ul>
       <li>
@@ -136,6 +136,9 @@
         <strong>Nutzung der App (dieselbe Wahl wie bei den Daten der Regenerationen)</strong>: Mit derselben Freigabe sendet die App ab Version 1.25.0 eine Zeile pro Tag darüber, wie du sie nutzt: wie oft du sie öffnest und verbindest, wie viele Sekunden sie verbunden ist und auf welchem Bildschirm (DPF, Motor, Diagnose, Agenda), wie oft du die Kaufseite siehst und wie viele Gratis-Tests du genutzt hast, ob du Pro hast und wie viele Tage nach der Installation du es gekauft hast, die Tage seit der Installation, deine Einstellungen (Einheiten, Sprache, Bildschirm immer an, Warnung vor der Regeneration), welche Karten du in den DPF-Tab kopiert und wie viele du ausgeblendet hast, wie viele Autos und offene Termine du in der Agenda hast und welcher Art (Inspektion, Kfz-Steuer…, nie die Texte, die du schreibst), erfolgreiche und fehlgeschlagene Neuverbindungen mit dem Adapter, empfangene und geöffnete Benachrichtigungen, die App-Version, Sprache und Land des Telefons und denselben Zufallscode. So verstehen wir, welche Teile der App wirklich nützen und wo wir sie verbessern können. Dieselbe Tabelle, dieselben Regeln: kein Name, keine E-Mail, kein Kennzeichen, keine VIN, keine GPS-Position, keine Kennungen des Telefons; wir verkaufen sie nicht und geben sie an niemanden weiter.
       </li>
       <li>
+        <strong>Anonyme tägliche Zählung</strong>: Ab Version 1.43.0 sendet die App an den Tagen, an denen du sie öffnest, eine Zählung ohne jeden Code oder jede Kennung an unser Google-Apps-Script: den gewählten Motor, ob der Adapter an diesem Tag geantwortet hat und ob die DPF-Daten angekommen sind, ob du Pro hast, deine Antwort zur anonymen Datenfreigabe (ja, nein oder noch nicht gefragt), die App-Version, die App-Sprache und das auf dem Telefon eingestellte Land. Das Script speichert nur die Summen pro Tag (wie viele Telefone je Kombination), keine einzelnen Zeilen: Man kann daraus nicht auf dich oder dein Telefon schließen, und zwei Zählungen lassen sich nicht miteinander verknüpfen. Wir senden keinen Namen, keine E-Mail, kein Kennzeichen, keine Fahrgestellnummer (VIN), keine GPS-Position und keine Kennungen des Telefons. Sie dient nur dazu, zu wissen, wie viele Menschen die App nutzen, auf welchen Motoren sie funktioniert und wo die DPF-Daten nicht ankommen.
+      </li>
+      <li>
         <strong>Diese Website (dpfguard.it)</strong>: Wir zählen Besuche anonym und ohne Cookies: für jede geöffnete Seite nur die Seite, die Sprache und den Tag, und welche Schaltflächen angetippt werden (Google Play, Schreib uns, Ergebnis von "Finde dein Auto", nie der eingegebene Text). Die Zählung landet im selben privaten Google-Tabellenblatt über Google Apps Script; IP-Adressen, Browserdaten oder Kennungen speichern wir nie.
       </li>
     </ul>
@@ -143,7 +146,7 @@
     <h2>2. Welche Daten wir nicht erheben</h2>
     <ul>
       <li>Keine Benutzerkonten oder Registrierung</li>
-      <li>Keine Analyse- oder Absturzberichtsdienste von Drittanbietern (die einzigen Statistiken sind die freiwilligen Antworten auf „Welches Auto fährst du?“ und die Daten zu Regenerationen, Motor und App-Nutzung, die du teilen möchtest)</li>
+      <li>Keine Analyse- oder Absturzberichtsdienste von Drittanbietern (die einzigen Statistiken sind die anonyme tägliche Zählung, die freiwilligen Antworten auf „Welches Auto fährst du?“ und die Daten zu Regenerationen, Motor und App-Nutzung, die du teilen möchtest)</li>
       <li>Keine Werbe-SDKs</li>
       <li>
         Keine Standortdaten (bis Android 11 verlangt das Betriebssystem die

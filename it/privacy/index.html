@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Informativa sulla privacy</h1>
-    <p class="updated">Ultimo aggiornamento: 18 dicembre 2026 (versione 1.42.0; dati standard del sistema AdBlue nei riepiloghi dei giri; codici di errore già visti)</p>
+    <p class="updated">Ultimo aggiornamento: 20 dicembre 2026 (versione 1.43.0; conteggio anonimo giornaliero)</p>
 
     <p>
       DPF Guard ("l'App") è un'applicazione Android che legge in tempo reale
@@ -48,7 +48,7 @@
 
     <h2>1. Dati che raccogliamo</h2>
     <p>
-      L'App non raccoglie dati personali. Niente di ciò che legge o salva viene inviato a noi o a un nostro server, a meno che non sia tu a decidere di mandarcelo: per email (vedi "Scansioni del motore che scegli di inviarci") o con il modulo facoltativo «Che auto hai?» (vedi più sotto), o con la condivisione anonima dei dati delle rigenerazioni, se la attivi. In particolare:
+      L'App non raccoglie dati personali. Niente di ciò che legge o salva viene inviato a noi o a un nostro server, a meno che non sia tu a decidere di mandarcelo: per email (vedi "Scansioni del motore che scegli di inviarci") o con il modulo facoltativo «Che auto hai?» (vedi più sotto), o con la condivisione anonima dei dati delle rigenerazioni, se la attivi. Fa eccezione un conteggio anonimo giornaliero, senza nessun codice che ti identifichi (vedi "Conteggio anonimo giornaliero"): serve solo a sapere quante persone usano l'App e su quali motori. In particolare:
     </p>
     <ul>
       <li>
@@ -133,6 +133,9 @@
         <strong>Uso dell'App (stessa scelta dei dati delle rigenerazioni)</strong>: con la stessa condivisione, dalla versione 1.25.0 l'App invia una riga al giorno su come la usi: quante volte la apri e la colleghi, per quanti secondi resta collegata e su quale schermata (FAP, Motore, Diagnosi, Agenda), quante volte vedi la pagina di acquisto e quante prove gratuite hai usato, se hai Pro e dopo quanti giorni dall'installazione l'hai comprato, i giorni dall'installazione, le impostazioni (unità, lingua, schermo sempre acceso, avviso prima della rigenerazione), quali card hai copiato nella tab FAP e quante ne hai spento, quante auto e scadenze aperte hai nell'Agenda e di che tipo (tagliando, bollo…, mai i testi che scrivi), i ricollegamenti all'adattatore riusciti e falliti, le notifiche ricevute e aperte, la versione dell'App, la lingua e il paese del telefono e lo stesso codice casuale. Serve a capire quali parti dell'App servono davvero e dove migliorarla. Stesso foglio, stesse regole: niente nome, email, targa, VIN, posizione GPS né identificativi del telefono; non li vendiamo e non li cediamo a nessuno.
       </li>
       <li>
+        <strong>Conteggio anonimo giornaliero</strong>: dalla versione 1.43.0, nei giorni in cui apri l'App, questa invia al nostro script Google Apps Script un conteggio senza nessun codice o identificativo: il motore scelto, se quel giorno l'adattatore ha risposto e se i dati del FAP sono arrivati, se hai Pro, la tua risposta alla condivisione dei dati anonimi (sì, no o non ancora chiesta), la versione dell'App, la lingua dell'App e il paese impostato sul telefono. Lo script conserva solo i totali per giorno (quanti telefoni per ogni combinazione), non le singole righe: non si può risalire a te né al tuo telefono, e due conteggi non si possono collegare fra loro. Non inviamo nome, email, targa, numero di telaio (VIN), posizione GPS né identificativi del telefono. Serve solo a sapere quante persone usano l'App, su quali motori funziona e dove i dati del FAP non arrivano.
+      </li>
+      <li>
         <strong>Questo sito (dpfguard.it)</strong>: contiamo le visite in forma anonima, senza cookie: per ogni pagina aperta solo la pagina, la lingua e il giorno, e quali pulsanti vengono toccati (Google Play, scrivici, esito di "Cerca la tua auto", mai il testo scritto). Il conteggio va nello stesso foglio Google privato, tramite Google Apps Script; non salviamo mai indirizzi IP, dati del browser o identificativi.
       </li>
     </ul>
@@ -140,7 +143,7 @@
     <h2>2. Dati che non raccogliamo</h2>
     <ul>
       <li>Nessun account né registrazione</li>
-      <li>Nessun servizio di statistiche o di segnalazione degli arresti anomali di terze parti (le sole statistiche sono le risposte facoltative a «Che auto hai?» e i dati delle rigenerazioni, del motore e d'uso dell'App che scegli di condividere)</li>
+      <li>Nessun servizio di statistiche o di segnalazione degli arresti anomali di terze parti (le sole statistiche sono il conteggio anonimo giornaliero, le risposte facoltative a «Che auto hai?» e i dati delle rigenerazioni, del motore e d'uso dell'App che scegli di condividere)</li>
       <li>Nessuna libreria pubblicitaria</li>
       <li>
         Nessun dato di posizione (fino ad Android 11 il sistema operativo

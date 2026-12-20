@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Polityka prywatności</h1>
-    <p class="updated">Ostatnia aktualizacja: 18 grudnia 2026 (wersja 1.42.0; standardowe dane układu AdBlue w podsumowaniach jazd; już widziane kody błędów)</p>
+    <p class="updated">Ostatnia aktualizacja: 20 grudnia 2026 (wersja 1.43.0; anonimowe dzienne liczenie)</p>
 
     <p>
       DPF Guard („Aplikacja”) to aplikacja na Androida, która odczytuje na
@@ -48,7 +48,7 @@
 
     <h2>1. Jakie dane zbieramy</h2>
     <p>
-      Aplikacja nie zbiera danych osobowych. Nic z tego, co odczytuje lub zapisuje, nie jest wysyłane do nas ani na nasz serwer, chyba że sam zdecydujesz się to wysłać: e-mailem (patrz „Skany silnika, które zdecydujesz się wysłać”) albo opcjonalnym formularzem „Jakim autem jeździsz?” (patrz niżej), albo udostępniając anonimowo dane swoich regeneracji, jeśli to włączysz. Szczegółowo:
+      Aplikacja nie zbiera danych osobowych. Nic z tego, co odczytuje lub zapisuje, nie jest wysyłane do nas ani na nasz serwer, chyba że sam zdecydujesz się to wysłać: e-mailem (patrz „Skany silnika, które zdecydujesz się wysłać”) albo opcjonalnym formularzem „Jakim autem jeździsz?” (patrz niżej), albo udostępniając anonimowo dane swoich regeneracji, jeśli to włączysz. Wyjątkiem jest anonimowe dzienne liczenie, bez żadnego kodu, który by Cię identyfikował (zob. „Anonimowe dzienne liczenie”): służy tylko do tego, by wiedzieć, ile osób korzysta z Aplikacji i na jakich silnikach. Szczegółowo:
     </p>
     <ul>
       <li>
@@ -133,6 +133,9 @@
         <strong>Korzystanie z Aplikacji (ten sam wybór co dane regeneracji)</strong>: przy tym samym udostępnianiu, od wersji 1.25.0 Aplikacja wysyła jeden wiersz dziennie o tym, jak z niej korzystasz: ile razy ją otwierasz i łączysz, ile sekund jest połączona i na którym ekranie (DPF, Silnik, Diagnostyka, Agenda), ile razy widzisz stronę zakupu i ile darmowych prób wykorzystałeś, czy masz Pro i ile dni po instalacji je kupiłeś, dni od instalacji, ustawienia (jednostki, język, ekran zawsze włączony, ostrzeżenie przed regeneracją), które karty skopiowałeś do zakładki DPF i ile wyłączyłeś, ile aut i otwartych terminów masz w Agendzie i jakiego rodzaju (przegląd, podatek…, nigdy wpisane przez Ciebie teksty), udane i nieudane ponowne połączenia z adapterem, otrzymane i otwarte powiadomienia, wersję Aplikacji, język i kraj telefonu oraz ten sam losowy kod. Pomaga nam to zrozumieć, które części Aplikacji są naprawdę przydatne i co poprawić. Ten sam arkusz, te same zasady: bez imienia, emaila, numeru rejestracyjnego, VIN, pozycji GPS i identyfikatorów telefonu; nie sprzedajemy ich i nikomu nie przekazujemy.
       </li>
       <li>
+        <strong>Anonimowe dzienne liczenie</strong>: od wersji 1.43.0, w dni, w które otwierasz Aplikację, wysyła ona do naszego skryptu Google Apps Script licznik bez żadnego kodu ani identyfikatora: wybrany silnik, czy tego dnia adapter odpowiedział i czy dotarły dane DPF, czy masz Pro, Twoją odpowiedź na udostępnianie anonimowych danych (tak, nie lub jeszcze nie zapytano), wersję Aplikacji, język Aplikacji i kraj ustawiony w telefonie. Skrypt przechowuje tylko sumy na dzień (ile telefonów dla każdej kombinacji), a nie pojedyncze wiersze: nie da się dojść do Ciebie ani do Twojego telefonu, a dwóch liczników nie można ze sobą powiązać. Nie wysyłamy imienia, emaila, numeru rejestracyjnego, numeru nadwozia (VIN), pozycji GPS ani identyfikatorów telefonu. Służy tylko do tego, by wiedzieć, ile osób korzysta z Aplikacji, na jakich silnikach działa i gdzie dane DPF nie docierają.
+      </li>
+      <li>
         <strong>Ta strona (dpfguard.it)</strong>: liczymy wizyty anonimowo, bez plików cookie: dla każdej otwartej strony tylko stronę, język i dzień oraz które przyciski są dotykane (Google Play, napisz do nas, wynik "Znajdź swoje auto", nigdy wpisany tekst). Licznik trafia do tego samego prywatnego arkusza Google przez Google Apps Script; nigdy nie zapisujemy adresów IP, danych przeglądarki ani identyfikatorów.
       </li>
     </ul>
@@ -140,7 +143,7 @@
     <h2>2. Jakich danych nie zbieramy</h2>
     <ul>
       <li>Brak kont i rejestracji</li>
-      <li>Brak zewnętrznych usług statystyk i raportowania awarii (jedyne statystyki to opcjonalne odpowiedzi na „Jakim autem jeździsz?” oraz dane regeneracji, silnika i korzystania z Aplikacji, które zdecydujesz się udostępnić)</li>
+      <li>Brak zewnętrznych usług statystyk i raportowania awarii (jedyne statystyki to anonimowe dzienne liczenie, opcjonalne odpowiedzi na „Jakim autem jeździsz?” oraz dane regeneracji, silnika i korzystania z Aplikacji, które zdecydujesz się udostępnić)</li>
       <li>Brak bibliotek reklamowych</li>
       <li>
         Brak danych o lokalizacji (do Androida 11 system wymaga uprawnienia
