@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Gizlilik politikası</h1>
-    <p class="updated">Son güncelleme: 18 Aralık 2026 (sürüm 1.42.0; sürüş özetlerinde AdBlue sisteminin standart verileri; daha önce görülen arıza kodları). Bu Türkçe çeviri henüz anadili Türkçe olan biri tarafından kontrol edilmedi; anlam farkı olursa İngilizce metin geçerlidir.</p>
+    <p class="updated">Son güncelleme: 20 Aralık 2026 (sürüm 1.43.0; anonim günlük sayım). Bu Türkçe çeviri henüz anadili Türkçe olan biri tarafından kontrol edilmedi; anlam farkı olursa İngilizce metin geçerlidir.</p>
 
     <p>
       DPF Guard ("Uygulama"), bir Bluetooth OBD2 adaptörü (Bluetooth Low
@@ -48,7 +48,7 @@
 
     <h2>1. Topladığımız veriler</h2>
     <p>
-      Uygulama kişisel veri toplamaz. Okuduğu ya da sakladığı hiçbir şey, sen göndermeye karar vermedikçe bize ya da bir sunucumuza gönderilmez: e-postayla ("Göndermeyi seçtiğin motor taramaları"na bak), isteğe bağlı "Hangi aracı kullanıyorsun?" formuyla (aşağıya bak) ya da açarsan rejenerasyon verilerini anonim olarak paylaşarak. Ayrıntılı olarak:
+      Uygulama kişisel veri toplamaz. Okuduğu ya da sakladığı hiçbir şey, sen göndermeye karar vermedikçe bize ya da bir sunucumuza gönderilmez: e-postayla ("Göndermeyi seçtiğin motor taramaları"na bak), isteğe bağlı "Hangi aracı kullanıyorsun?" formuyla (aşağıya bak) ya da açarsan rejenerasyon verilerini anonim olarak paylaşarak. Tek istisna, seni tanımlayan hiçbir kod içermeyen anonim bir günlük sayımdır (bkz. "Anonim günlük sayım"): yalnızca Uygulamayı kaç kişinin ve hangi motorlarda kullandığını bilmemize yarar. Ayrıntılı olarak:
     </p>
     <ul>
       <li>
@@ -100,6 +100,9 @@
         <strong>Uygulama kullanımı (rejenerasyon verileriyle aynı seçim)</strong>: aynı paylaşımla, 1.25.0 sürümünden itibaren Uygulama nasıl kullandığına dair günde bir satır gönderir: ne sıklıkla açtığın ve bağladığın, kaç saniye bağlı kaldığı ve hangi ekranda (DPF, Motor, Teşhis, Ajanda), satın alma sayfasını ne sıklıkla gördüğün ve kaç ücretsiz deneme kullandığın, Pro'n olup olmadığı ve yükledikten kaç gün sonra satın aldığın, yüklemeden beri geçen günler, ayarların (birimler, dil, ekran hep açık, rejenerasyondan önce uyarı), DPF sekmesine hangi kartları kopyaladığın ve kaçını kapattığın, Ajanda'da kaç araç ve açık hatırlatıcın olduğu ve türleri (bakım, vergi…; yazdığın metin asla), adaptöre başarılı ve başarısız yeniden bağlanmalar, alınan ve açılan bildirimler, Uygulama sürümü, telefonun dili ve ülkesi ve aynı rastgele kod. Uygulama'nın hangi bölümlerinin gerçekten yararlı olduğunu ve nerede geliştirileceğini anlamamıza yardım eder. Aynı tablo, aynı kurallar: ad, e-posta, plaka, VIN, GPS konumu ya da telefon tanımlayıcıları yok; satmayız ya da kimseye vermeyiz.
       </li>
       <li>
+        <strong>Anonim günlük sayım</strong>: 1.43.0 sürümünden itibaren, Uygulamayı açtığın günlerde Uygulama, Google Apps Script betiğimize hiçbir kod ya da tanımlayıcı içermeyen bir sayım gönderir: seçilen motor, o gün adaptörün yanıt verip vermediği ve DPF verilerinin gelip gelmediği, Pro'n olup olmadığı, anonim veri paylaşımına verdiğin yanıt (evet, hayır ya da henüz sorulmadı), Uygulama sürümü, Uygulama dili ve telefonda ayarlı ülke. Betik yalnızca günlük toplamları (her kombinasyon için kaç telefon) saklar, tek tek satırları değil: sana ya da telefonuna ulaşılamaz ve iki sayım birbirine bağlanamaz. Ad, e-posta, plaka, şasi numarası (VIN), GPS konumu veya telefon tanımlayıcıları göndermeyiz. Yalnızca Uygulamayı kaç kişinin kullandığını, hangi motorlarda çalıştığını ve DPF verilerinin nerede gelmediğini bilmek için kullanılır.
+      </li>
+      <li>
         <strong>Bu web sitesi (dpfguard.it)</strong>: ziyaretleri çerez kullanmadan anonim olarak sayarız: açılan her sayfa için yalnızca sayfa, dil ve gün ile hangi düğmelere dokunulduğu (Google Play, bize yaz, "Aracını bul" sonucu; yazdığın metin asla). Sayım Google Apps Script aracılığıyla aynı özel Google E-Tablosuna gider; IP adreslerini, tarayıcı verilerini ya da tanımlayıcıları asla kaydetmeyiz.
       </li>
     </ul>
@@ -107,7 +110,7 @@
     <h2>2. Toplamadığımız veriler</h2>
     <ul>
       <li>Kullanıcı hesabı ya da kayıt yok</li>
-      <li>Üçüncü taraf analiz ya da çökme raporlama hizmeti yok (tek istatistikler, "Hangi aracı kullanıyorsun?" sorusuna isteğe bağlı yanıtlar ile paylaşmayı seçtiğin rejenerasyon, motor ve Uygulama kullanımı verileridir)</li>
+      <li>Üçüncü taraf analiz ya da çökme raporlama hizmeti yok (tek istatistikler, anonim günlük sayım, "Hangi aracı kullanıyorsun?" sorusuna isteğe bağlı yanıtlar ile paylaşmayı seçtiğin rejenerasyon, motor ve Uygulama kullanımı verileridir)</li>
       <li>Reklam SDK'sı yok</li>
       <li>
         Konum verisi yok (Android 11 ve öncesinde işletim sistemi Bluetooth cihazlarını taramak için konum iznini zorunlu kılar, ancak Uygulama konumunu asla okumaz ya da kullanmaz)

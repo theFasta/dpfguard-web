@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Política de privacidad</h1>
-    <p class="updated">Última actualización: 18 de diciembre de 2026 (versión 1.42.0; datos estándar del sistema AdBlue en los resúmenes de los trayectos; códigos de error ya vistos)</p>
+    <p class="updated">Última actualización: 20 de diciembre de 2026 (versión 1.43.0; recuento anónimo diario)</p>
 
     <p>
       DPF Guard («la App») es una aplicación para Android que lee datos OBD2
@@ -48,7 +48,7 @@
 
     <h2>1. Datos que recogemos</h2>
     <p>
-      La App no recoge datos personales. Nada de lo que lee o guarda se envía a nosotros ni a un servidor nuestro, salvo que tú decidas enviárnoslo: por email (ver «Escaneos del motor que decides enviar») o con el formulario opcional «¿Qué coche tienes?» (ver más abajo), o compartiendo de forma anónima los datos de tus regeneraciones, si lo activas. En concreto:
+      La App no recoge datos personales. Nada de lo que lee o guarda se envía a nosotros ni a un servidor nuestro, salvo que tú decidas enviárnoslo: por email (ver «Escaneos del motor que decides enviar») o con el formulario opcional «¿Qué coche tienes?» (ver más abajo), o compartiendo de forma anónima los datos de tus regeneraciones, si lo activas. La excepción es un recuento anónimo diario, sin ningún código que te identifique (ver «Recuento anónimo diario»): solo sirve para saber cuántas personas usan la App y en qué motores. En concreto:
     </p>
     <ul>
       <li>
@@ -134,6 +134,9 @@
         <strong>Uso de la App (la misma elección que los datos de las regeneraciones)</strong>: con la misma opción, desde la versión 1.25.0 la App envía una fila al día sobre cómo la usas: cuántas veces la abres y la conectas, cuántos segundos está conectada y en qué pantalla (FAP, Motor, Diagnóstico, Agenda), cuántas veces ves la página de compra y cuántas pruebas gratuitas has usado, si tienes Pro y cuántos días después de instalarla lo compraste, los días desde la instalación, los ajustes (unidades, idioma, pantalla siempre encendida, aviso antes de la regeneración), qué tarjetas has copiado en la pestaña FAP y cuántas has apagado, cuántos coches y vencimientos abiertos tienes en la Agenda y de qué tipo (revisión, impuesto…, nunca los textos que escribes), las reconexiones al adaptador logradas y fallidas, las notificaciones recibidas y abiertas, la versión de la App, el idioma y el país del teléfono y el mismo código aleatorio. Sirve para entender qué partes de la App son realmente útiles y dónde mejorarla. Misma hoja, mismas reglas: sin nombre, email, matrícula, VIN, posición GPS ni identificadores del teléfono; no los vendemos ni los cedemos a nadie.
       </li>
       <li>
+        <strong>Recuento anónimo diario</strong>: desde la versión 1.43.0, los días en que abres la App, esta envía a nuestro script de Google Apps Script un recuento sin ningún código ni identificador: el motor elegido, si ese día el adaptador respondió y si llegaron los datos del FAP, si tienes Pro, tu respuesta a compartir los datos anónimos (sí, no o todavía no preguntado), la versión de la App, el idioma de la App y el país configurado en el teléfono. El script guarda solo los totales por día (cuántos teléfonos para cada combinación), no las filas sueltas: no se puede llegar a ti ni a tu teléfono, y dos recuentos no se pueden relacionar entre sí. No enviamos nombre, email, matrícula, número de bastidor (VIN), posición GPS ni identificadores del teléfono. Solo sirve para saber cuántas personas usan la App, en qué motores funciona y dónde no llegan los datos del FAP.
+      </li>
+      <li>
         <strong>Este sitio (dpfguard.it)</strong>: contamos las visitas de forma anónima, sin cookies: por cada página abierta solo la página, el idioma y el día, y qué botones se tocan (Google Play, escríbenos, resultado de "Busca tu coche", nunca el texto escrito). El recuento va a la misma hoja de Google privada, mediante Google Apps Script; nunca guardamos direcciones IP, datos del navegador ni identificadores.
       </li>
     </ul>
@@ -141,7 +144,7 @@
     <h2>2. Datos que no recogemos</h2>
     <ul>
       <li>Ninguna cuenta de usuario ni registro</li>
-      <li>Ningún servicio de estadísticas o de informes de fallos de terceros (las únicas estadísticas son las respuestas opcionales a «¿Qué coche tienes?» y los datos de las regeneraciones, del motor y de uso de la App que decides compartir)</li>
+      <li>Ningún servicio de estadísticas o de informes de fallos de terceros (las únicas estadísticas son el recuento anónimo diario, las respuestas opcionales a «¿Qué coche tienes?» y los datos de las regeneraciones, del motor y de uso de la App que decides compartir)</li>
       <li>Ningún SDK publicitario</li>
       <li>
         Ningún dato de ubicación (en Android 11 y anteriores el sistema
