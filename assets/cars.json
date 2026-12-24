@@ -170,6 +170,16 @@
    "cars": [
     "Jeep Renegade 1.6 MultiJet 120 CV"
    ]
+  },
+  {
+   "status": "ok",
+   "engine": "3.0 Duramax",
+   "cc": "2993",
+   "maker": "GMC",
+   "keywords": "lm2 gm diesel pickup",
+   "cars": [
+    "GMC Sierra 1500 3.0 Duramax (2020-2022)"
+   ]
   }
  ]
 }
