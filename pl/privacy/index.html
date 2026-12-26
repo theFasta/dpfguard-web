@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Polityka prywatności</h1>
-    <p class="updated">Ostatnia aktualizacja: 23 grudnia 2026 (wersja 1.45.0; samochód podany przy pierwszym uruchomieniu)</p>
+    <p class="updated">Ostatnia aktualizacja: 26 grudnia 2026 (wersja 1.47.0; wyszukiwanie danych silnika przy opcji "Inny silnik")</p>
 
     <p>
       DPF Guard („Aplikacja”) to aplikacja na Androida, która odczytuje na
@@ -48,7 +48,7 @@
 
     <h2>1. Jakie dane zbieramy</h2>
     <p>
-      Aplikacja nie zbiera danych osobowych. Nic z tego, co odczytuje lub zapisuje, nie jest wysyłane do nas ani na nasz serwer, chyba że sam zdecydujesz się to wysłać: e-mailem (patrz „Skany silnika, które zdecydujesz się wysłać”) albo opcjonalnym formularzem „Jakim autem jeździsz?” (patrz niżej), albo udostępniając anonimowo dane swoich regeneracji, jeśli to włączysz. Wyjątkiem jest anonimowe dzienne liczenie, bez żadnego kodu, który by Cię identyfikował (zob. „Anonimowe dzienne liczenie”): służy tylko do tego, by wiedzieć, ile osób korzysta z Aplikacji i na jakich silnikach. Szczegółowo:
+      Aplikacja nie zbiera danych osobowych. Nic z tego, co odczytuje lub zapisuje, nie jest wysyłane do nas ani na nasz serwer, chyba że sam zdecydujesz się to wysłać: e-mailem (patrz „Skany silnika, które zdecydujesz się wysłać”) albo opcjonalnym formularzem „Jakim autem jeździsz?” (patrz niżej), albo udostępniając anonimowo dane swoich regeneracji, jeśli to włączysz. Są dwa wyjątki, oba bez żadnego kodu, który by Cię identyfikował: wyszukiwanie danych silnika, tylko przy opcji "Inny silnik" (zob. "Wyszukiwanie danych silnika"), oraz anonimowe dzienne liczenie, bez żadnego kodu, który by Cię identyfikował (zob. „Anonimowe dzienne liczenie”): służy tylko do tego, by wiedzieć, ile osób korzysta z Aplikacji i na jakich silnikach. Szczegółowo:
     </p>
     <ul>
       <li>
@@ -133,6 +133,9 @@
         <strong>Korzystanie z Aplikacji (ten sam wybór co dane regeneracji)</strong>: przy tym samym udostępnianiu, od wersji 1.25.0 Aplikacja wysyła jeden wiersz dziennie o tym, jak z niej korzystasz: ile razy ją otwierasz i łączysz, ile sekund jest połączona i na którym ekranie (DPF, Silnik, Diagnostyka, Agenda), ile razy widzisz stronę zakupu i ile darmowych prób wykorzystałeś, czy masz Pro i ile dni po instalacji je kupiłeś, dni od instalacji, ustawienia (jednostki, język, ekran zawsze włączony, ostrzeżenie przed regeneracją), które karty skopiowałeś do zakładki DPF i ile wyłączyłeś, ile aut i otwartych terminów masz w Agendzie i jakiego rodzaju (przegląd, podatek…, nigdy wpisane przez Ciebie teksty), udane i nieudane ponowne połączenia z adapterem, otrzymane i otwarte powiadomienia, wersję Aplikacji, język i kraj telefonu oraz ten sam losowy kod. Pomaga nam to zrozumieć, które części Aplikacji są naprawdę przydatne i co poprawić. Ten sam arkusz, te same zasady: bez imienia, emaila, numeru rejestracyjnego, VIN, pozycji GPS i identyfikatorów telefonu; nie sprzedajemy ich i nikomu nie przekazujemy.
       </li>
       <li>
+        <strong>Wyszukiwanie danych silnika (tylko przy opcji "Inny silnik")</strong>: od wersji 1.47.0, jeśli wybierzesz "Inny silnik", Aplikacja podczas połączenia sprawdza, które zapytania tylko do odczytu rozumie sterownik silnika, i wysyła do naszego skryptu Google Apps Script listę tych, które odpowiadają, z liczbą bajtów, nigdy wartości. Robi to także wtedy, gdy nie udostępniasz anonimowych danych, i dopiero po pokazaniu Ci informacji w zakładce Silnik. Z listą wysyłane są: marka, odczytana z pierwszych 3 znaków numeru nadwozia (VIN), takich samych dla wszystkich aut tego producenta, nigdy reszta; numer oprogramowania sterownika, taki sam we wszystkich autach z tym oprogramowaniem; auto podane przez Ciebie w Aplikacji, jeśli je podasz; kraj ustawiony w telefonie; wersja Aplikacji. Skrypt łączy w tych samych wierszach odpowiedzi wszystkich aut z tym samym sterownikiem, z liczbą telefonów, które wzięły udział: nie ma żadnego kodu telefonu, daty ani miasta, więc nie możemy dojść do Ciebie. Nie wysyłamy imienia, emaila, numeru rejestracyjnego, pozycji GPS ani identyfikatorów telefonu. Służy to ustaleniu, jakie dane odczytywać w silnikach, których Aplikacja jeszcze nie zna. Jeśli wolisz tego nie wysyłać, wybierz w Aplikacji inny silnik z listy albo nie łącz jej z autem. Jeśli udostępniasz anonimowe dane, wartości znalezionych kodów trafiają też do podsumowania każdej jazdy (zob. dane techniczne silnika powyżej).
+      </li>
+      <li>
         <strong>Anonimowe dzienne liczenie</strong>: od wersji 1.43.0, w dni, w które otwierasz Aplikację, wysyła ona do naszego skryptu Google Apps Script licznik bez żadnego kodu ani identyfikatora: wybrany silnik, czy tego dnia adapter odpowiedział i czy dotarły dane DPF, czy masz Pro, Twoją odpowiedź na udostępnianie anonimowych danych (tak, nie lub jeszcze nie zapytano), wersję Aplikacji, język Aplikacji i kraj ustawiony w telefonie. Skrypt przechowuje tylko sumy na dzień (ile telefonów dla każdej kombinacji), a nie pojedyncze wiersze: nie da się dojść do Ciebie ani do Twojego telefonu, a dwóch liczników nie można ze sobą powiązać. Nie wysyłamy imienia, emaila, numeru rejestracyjnego, numeru nadwozia (VIN), pozycji GPS ani identyfikatorów telefonu. Służy tylko do tego, by wiedzieć, ile osób korzysta z Aplikacji, na jakich silnikach działa i gdzie dane DPF nie docierają.
       </li>
       <li>
@@ -143,7 +146,7 @@
     <h2>2. Jakich danych nie zbieramy</h2>
     <ul>
       <li>Brak kont i rejestracji</li>
-      <li>Brak zewnętrznych usług statystyk i raportowania awarii (jedyne statystyki to anonimowe dzienne liczenie, opcjonalne odpowiedzi na „Jakim autem jeździsz?” oraz dane regeneracji, silnika i korzystania z Aplikacji, które zdecydujesz się udostępnić)</li>
+      <li>Brak zewnętrznych usług statystyk i raportowania awarii (jedyne statystyki to anonimowe dzienne liczenie, wyszukiwanie danych silnika przy opcji "Inny silnik", opcjonalne odpowiedzi na „Jakim autem jeździsz?” oraz dane regeneracji, silnika i korzystania z Aplikacji, które zdecydujesz się udostępnić)</li>
       <li>Brak bibliotek reklamowych</li>
       <li>
         Brak danych o lokalizacji (do Androida 11 system wymaga uprawnienia
@@ -193,7 +196,7 @@
         Google Play.
       </li>
       <li>
-        <strong>INTERNET</strong>: do zakupów i aktualizacji przez Google Play oraz, tylko jeśli odpowiesz, do wysłania „Jakim autem jeździsz?” oraz, tylko jeśli to włączysz, do wysyłania anonimowych danych regeneracji i danych technicznych silnika; oraz do pobierania listy danych do odczytu z silnika, która nie zawiera nic Twojego.
+        <strong>INTERNET</strong>: do zakupów i aktualizacji przez Google Play oraz, tylko jeśli odpowiesz, do wysłania „Jakim autem jeździsz?” oraz, tylko jeśli to włączysz, do wysyłania anonimowych danych regeneracji i danych technicznych silnika; oraz do pobierania listy danych do odczytu z silnika, która nie zawiera nic Twojego. Służy też do bezpłatnych prób przypisanych do auta, anonimowego dziennego liczenia i wyszukiwania danych silnika przy opcji "Inny silnik".
       </li>
     </ul>
 

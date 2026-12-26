@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Política de privacidad</h1>
-    <p class="updated">Última actualización: 23 de diciembre de 2026 (versión 1.45.0; coche indicado al abrir la App por primera vez)</p>
+    <p class="updated">Última actualización: 26 de diciembre de 2026 (versión 1.47.0; búsqueda de los datos del motor con "Otro motor")</p>
 
     <p>
       DPF Guard («la App») es una aplicación para Android que lee datos OBD2
@@ -48,7 +48,7 @@
 
     <h2>1. Datos que recogemos</h2>
     <p>
-      La App no recoge datos personales. Nada de lo que lee o guarda se envía a nosotros ni a un servidor nuestro, salvo que tú decidas enviárnoslo: por email (ver «Escaneos del motor que decides enviar») o con el formulario opcional «¿Qué coche tienes?» (ver más abajo), o compartiendo de forma anónima los datos de tus regeneraciones, si lo activas. La excepción es un recuento anónimo diario, sin ningún código que te identifique (ver «Recuento anónimo diario»): solo sirve para saber cuántas personas usan la App y en qué motores. En concreto:
+      La App no recoge datos personales. Nada de lo que lee o guarda se envía a nosotros ni a un servidor nuestro, salvo que tú decidas enviárnoslo: por email (ver «Escaneos del motor que decides enviar») o con el formulario opcional «¿Qué coche tienes?» (ver más abajo), o compartiendo de forma anónima los datos de tus regeneraciones, si lo activas. Hay dos excepciones, ambas sin ningún código que te identifique: la búsqueda de los datos del motor, solo con "Otro motor" (ver "Búsqueda de los datos del motor"), y un recuento anónimo diario, sin ningún código que te identifique (ver «Recuento anónimo diario»): solo sirve para saber cuántas personas usan la App y en qué motores. En concreto:
     </p>
     <ul>
       <li>
@@ -134,6 +134,9 @@
         <strong>Uso de la App (la misma elección que los datos de las regeneraciones)</strong>: con la misma opción, desde la versión 1.25.0 la App envía una fila al día sobre cómo la usas: cuántas veces la abres y la conectas, cuántos segundos está conectada y en qué pantalla (FAP, Motor, Diagnóstico, Agenda), cuántas veces ves la página de compra y cuántas pruebas gratuitas has usado, si tienes Pro y cuántos días después de instalarla lo compraste, los días desde la instalación, los ajustes (unidades, idioma, pantalla siempre encendida, aviso antes de la regeneración), qué tarjetas has copiado en la pestaña FAP y cuántas has apagado, cuántos coches y vencimientos abiertos tienes en la Agenda y de qué tipo (revisión, impuesto…, nunca los textos que escribes), las reconexiones al adaptador logradas y fallidas, las notificaciones recibidas y abiertas, la versión de la App, el idioma y el país del teléfono y el mismo código aleatorio. Sirve para entender qué partes de la App son realmente útiles y dónde mejorarla. Misma hoja, mismas reglas: sin nombre, email, matrícula, VIN, posición GPS ni identificadores del teléfono; no los vendemos ni los cedemos a nadie.
       </li>
       <li>
+        <strong>Búsqueda de los datos del motor (solo con "Otro motor")</strong>: desde la versión 1.47.0, si eliges "Otro motor", mientras está conectada la App prueba qué peticiones de solo lectura entiende la centralita del coche y envía a nuestro script de Google Apps Script la lista de las que responden, con el número de bytes, nunca los valores. Lo hace aunque no compartas los datos anónimos, y solo después de mostrarte el aviso en la pestaña Motor. Con la lista van: la marca, sacada de los 3 primeros caracteres del número de bastidor (VIN), iguales en todos los coches de ese fabricante, nunca el resto; el número del software de la centralita, igual en todos los coches con ese software; el coche que nos has indicado en la App, si lo has hecho; el país configurado en el teléfono; la versión de la App. El script une en las mismas filas las respuestas de todos los coches con la misma centralita, con el número de teléfonos que han participado: no hay ningún código del teléfono, fecha ni ciudad, así que no podemos llegar a ti. No enviamos nombre, email, matrícula, posición GPS ni identificadores del teléfono. Sirve para descubrir qué datos leer en los motores que la App todavía no conoce. Si prefieres no enviarlo, elige un motor concreto de la lista de la App o no la conectes al coche. Si compartes los datos anónimos, los valores de los códigos encontrados entran también en el resumen de cada viaje (ver los datos técnicos del motor más arriba).
+      </li>
+      <li>
         <strong>Recuento anónimo diario</strong>: desde la versión 1.43.0, los días en que abres la App, esta envía a nuestro script de Google Apps Script un recuento sin ningún código ni identificador: el motor elegido, si ese día el adaptador respondió y si llegaron los datos del FAP, si tienes Pro, tu respuesta a compartir los datos anónimos (sí, no o todavía no preguntado), la versión de la App, el idioma de la App y el país configurado en el teléfono. El script guarda solo los totales por día (cuántos teléfonos para cada combinación), no las filas sueltas: no se puede llegar a ti ni a tu teléfono, y dos recuentos no se pueden relacionar entre sí. No enviamos nombre, email, matrícula, número de bastidor (VIN), posición GPS ni identificadores del teléfono. Solo sirve para saber cuántas personas usan la App, en qué motores funciona y dónde no llegan los datos del FAP.
       </li>
       <li>
@@ -144,7 +147,7 @@
     <h2>2. Datos que no recogemos</h2>
     <ul>
       <li>Ninguna cuenta de usuario ni registro</li>
-      <li>Ningún servicio de estadísticas o de informes de fallos de terceros (las únicas estadísticas son el recuento anónimo diario, las respuestas opcionales a «¿Qué coche tienes?» y los datos de las regeneraciones, del motor y de uso de la App que decides compartir)</li>
+      <li>Ningún servicio de estadísticas o de informes de fallos de terceros (las únicas estadísticas son el recuento anónimo diario, la búsqueda de los datos del motor con "Otro motor", las respuestas opcionales a «¿Qué coche tienes?» y los datos de las regeneraciones, del motor y de uso de la App que decides compartir)</li>
       <li>Ningún SDK publicitario</li>
       <li>
         Ningún dato de ubicación (en Android 11 y anteriores el sistema
@@ -193,7 +196,7 @@
         mediante Google Play.
       </li>
       <li>
-        <strong>INTERNET</strong>: para las compras y las actualizaciones a través de Google Play y, solo si respondes, para enviar «¿Qué coche tienes?» y, solo si lo activas, para enviar los datos anónimos de las regeneraciones y los datos técnicos del motor; y para descargar la lista de datos que leer en el motor, que no contiene nada tuyo.
+        <strong>INTERNET</strong>: para las compras y las actualizaciones a través de Google Play y, solo si respondes, para enviar «¿Qué coche tienes?» y, solo si lo activas, para enviar los datos anónimos de las regeneraciones y los datos técnicos del motor; y para descargar la lista de datos que leer en el motor, que no contiene nada tuyo. También se usa para las pruebas gratuitas por coche, el recuento anónimo diario y la búsqueda de los datos del motor con "Otro motor".
       </li>
     </ul>
 

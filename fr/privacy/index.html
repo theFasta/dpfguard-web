@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Politique de confidentialité</h1>
-    <p class="updated">Dernière mise à jour : 23 décembre 2026 (version 1.45.0 ; voiture indiquée à la première ouverture)</p>
+    <p class="updated">Dernière mise à jour : 26 décembre 2026 (version 1.47.0 ; recherche des données du moteur avec "Autre moteur")</p>
 
     <p>
       DPF Guard (« l'Application ») est une application Android qui lit en
@@ -49,7 +49,7 @@
 
     <h2>1. Données que nous collectons</h2>
     <p>
-      L'Application ne collecte pas de données personnelles. Rien de ce qu'elle lit ou enregistre n'est envoyé à nous ou à un de nos serveurs, sauf si vous décidez de nous l'envoyer : par e-mail (voir « Analyses du moteur que vous choisissez d'envoyer ») ou avec le formulaire facultatif « Quelle voiture avez-vous ? » (voir plus bas), ou en partageant de façon anonyme les données de vos régénérations, si vous l'activez. Seule exception : un comptage anonyme quotidien, sans aucun code qui vous identifie (voir « Comptage anonyme quotidien ») ; il sert uniquement à savoir combien de personnes utilisent l'Application et sur quels moteurs. En détail :
+      L'Application ne collecte pas de données personnelles. Rien de ce qu'elle lit ou enregistre n'est envoyé à nous ou à un de nos serveurs, sauf si vous décidez de nous l'envoyer : par e-mail (voir « Analyses du moteur que vous choisissez d'envoyer ») ou avec le formulaire facultatif « Quelle voiture avez-vous ? » (voir plus bas), ou en partageant de façon anonyme les données de vos régénérations, si vous l'activez. Il y a deux exceptions, toutes deux sans aucun code qui vous identifie : la recherche des données du moteur, uniquement avec "Autre moteur" (voir "Recherche des données du moteur"), et un comptage anonyme quotidien, sans aucun code qui vous identifie (voir « Comptage anonyme quotidien ») ; il sert uniquement à savoir combien de personnes utilisent l'Application et sur quels moteurs. En détail :
     </p>
     <ul>
       <li>
@@ -138,6 +138,9 @@
         <strong>Utilisation de l'Application (même choix que les données des régénérations)</strong> : avec le même partage, à partir de la version 1.25.0 l'Application envoie une ligne par jour sur votre utilisation : combien de fois vous l'ouvrez et la connectez, combien de secondes elle reste connectée et sur quel écran (FAP, Moteur, Diagnostic, Agenda), combien de fois vous voyez la page d'achat et combien d'essais gratuits vous avez utilisés, si vous avez Pro et combien de jours après l'installation vous l'avez acheté, les jours depuis l'installation, vos réglages (unités, langue, écran toujours allumé, alerte avant la régénération), quelles cartes vous avez copiées dans l'onglet FAP et combien vous en avez masquées, combien de voitures et d'échéances ouvertes vous avez dans l'Agenda et de quel type (entretien, taxe…, jamais les textes que vous saisissez), les reconnexions à l'adaptateur réussies et échouées, les notifications reçues et ouvertes, la version de l'Application, la langue et le pays du téléphone et le même code aléatoire. Cela nous aide à comprendre quelles parties de l'Application sont vraiment utiles et où l'améliorer. Même feuille, mêmes règles : ni nom, ni email, ni plaque, ni VIN, ni position GPS, ni identifiants du téléphone ; nous ne les vendons pas et ne les cédons à personne.
       </li>
       <li>
+        <strong>Recherche des données du moteur (uniquement avec "Autre moteur")</strong> : à partir de la version 1.47.0, si vous choisissez "Autre moteur", l'Application essaie, pendant qu'elle est connectée, quelles requêtes de lecture seule le calculateur du moteur comprend et envoie à notre script Google Apps Script la liste de celles qui répondent, avec le nombre d'octets, jamais les valeurs. Elle le fait même si vous ne partagez pas les données anonymes, et seulement après vous avoir montré l'avis dans l'onglet Moteur. Avec la liste partent : la marque, tirée des 3 premiers caractères du numéro de châssis (VIN), identiques pour toutes les voitures de ce constructeur, jamais le reste ; le numéro du logiciel du calculateur, identique sur toutes les voitures ayant ce logiciel ; la voiture que vous nous avez indiquée dans l'Application, si vous l'avez fait ; le pays réglé sur le téléphone ; la version de l'Application. Le script réunit dans les mêmes lignes les réponses de toutes les voitures ayant le même calculateur, avec le nombre de téléphones qui ont participé : il n'y a ni code du téléphone, ni date, ni ville, nous ne pouvons donc pas remonter jusqu'à vous. Nous n'envoyons ni nom, ni email, ni plaque d'immatriculation, ni position GPS, ni identifiants du téléphone. Cela sert à découvrir quelles données lire sur les moteurs que l'Application ne connaît pas encore. Si vous préférez ne pas l'envoyer, choisissez un moteur précis dans la liste de l'Application ou ne la connectez pas à la voiture. Si vous partagez les données anonymes, les valeurs des codes trouvés entrent aussi dans le résumé de chaque trajet (voir les données techniques du moteur plus haut).
+      </li>
+      <li>
         <strong>Comptage anonyme quotidien</strong> : à partir de la version 1.43.0, les jours où vous ouvrez l'Application, elle envoie à notre script Google Apps Script un comptage sans aucun code ni identifiant : le moteur choisi, si l'adaptateur a répondu ce jour-là et si les données du FAP sont arrivées, si vous avez Pro, votre réponse au partage des données anonymes (oui, non ou pas encore demandé), la version de l'Application, la langue de l'Application et le pays réglé sur le téléphone. Le script ne conserve que les totaux par jour (combien de téléphones pour chaque combinaison), pas les lignes individuelles : impossible de remonter jusqu'à vous ou à votre téléphone, et deux comptages ne peuvent pas être reliés entre eux. Nous n'envoyons ni nom, ni email, ni plaque d'immatriculation, ni numéro de châssis (VIN), ni position GPS, ni identifiants du téléphone. Il sert uniquement à savoir combien de personnes utilisent l'Application, sur quels moteurs elle fonctionne et où les données du FAP n'arrivent pas.
       </li>
       <li>
@@ -148,7 +151,7 @@
     <h2>2. Données que nous ne collectons pas</h2>
     <ul>
       <li>Aucun compte ni inscription</li>
-      <li>Aucun service tiers de statistiques ou de rapport de plantage (les seules statistiques sont le comptage anonyme quotidien, les réponses facultatives à « Quelle voiture avez-vous ? » et les données des régénérations, du moteur et d'utilisation de l'Application que vous choisissez de partager)</li>
+      <li>Aucun service tiers de statistiques ou de rapport de plantage (les seules statistiques sont le comptage anonyme quotidien, la recherche des données du moteur avec "Autre moteur", les réponses facultatives à « Quelle voiture avez-vous ? » et les données des régénérations, du moteur et d'utilisation de l'Application que vous choisissez de partager)</li>
       <li>Aucun SDK publicitaire</li>
       <li>
         Aucune donnée de localisation (jusqu'à Android 11, le système exige
@@ -199,7 +202,7 @@
         Play.
       </li>
       <li>
-        <strong>INTERNET</strong> : pour les achats et les mises à jour via Google Play et, seulement si vous répondez, pour envoyer « Quelle voiture avez-vous ? » et, seulement si vous l'activez, pour envoyer les données anonymes des régénérations et les données techniques du moteur ; et pour télécharger la liste des données à lire sur le moteur, qui ne contient rien de vous.
+        <strong>INTERNET</strong> : pour les achats et les mises à jour via Google Play et, seulement si vous répondez, pour envoyer « Quelle voiture avez-vous ? » et, seulement si vous l'activez, pour envoyer les données anonymes des régénérations et les données techniques du moteur ; et pour télécharger la liste des données à lire sur le moteur, qui ne contient rien de vous. Elle sert aussi aux essais gratuits par voiture, au comptage anonyme quotidien et à la recherche des données du moteur avec "Autre moteur".
       </li>
     </ul>
 

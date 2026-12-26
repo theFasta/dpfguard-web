@@ -35,7 +35,7 @@
 <main class="legal">
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 23 December 2026 (version 1.45.0; car chosen at the first opening)</p>
+    <p class="updated">Last updated: 26 December 2026 (version 1.47.0; engine data search with "Other engine")</p>
 
     <p>
       DPF Guard ("the App") is an Android application that reads live OBD2
@@ -48,7 +48,7 @@
 
     <h2>1. Data we collect</h2>
     <p>
-      The App does not collect personal data. Nothing it reads or stores is sent to us or to a server of ours, unless you decide to send it: by email (see "Engine scans you choose to send") or with the optional "What car do you drive?" form (see below), or by sharing your regeneration data anonymously, if you turn it on. One exception is an anonymous daily count, with no code that identifies you (see "Anonymous daily count"): it only tells us how many people use the App and on which engines. Specifically:
+      The App does not collect personal data. Nothing it reads or stores is sent to us or to a server of ours, unless you decide to send it: by email (see "Engine scans you choose to send") or with the optional "What car do you drive?" form (see below), or by sharing your regeneration data anonymously, if you turn it on. There are two exceptions, both with no code that identifies you: the engine data search, only with "Other engine" (see "Engine data search"), and an anonymous daily count, with no code that identifies you (see "Anonymous daily count"): it only tells us how many people use the App and on which engines. Specifically:
     </p>
     <ul>
       <li>
@@ -132,6 +132,9 @@
         <strong>App usage (same choice as the regeneration data)</strong>: with the same sharing, from version 1.25.0 the App sends one row a day about how you use it: how often you open it and connect it, for how many seconds it stays connected and on which screen (DPF, Engine, Diagnostics, Agenda), how often you see the purchase page and how many free trials you have used, whether you have Pro and how many days after installing you bought it, the days since installing, your settings (units, language, screen always on, warning before the regeneration), which cards you copied to the DPF tab and how many you turned off, how many cars and open reminders you have in the Agenda and of which type (service, road tax…, never the text you type), successful and failed reconnections to the adapter, notifications received and opened, the App version, the phone's language and country and the same random code. It helps us understand which parts of the App are really useful and where to improve it. Same sheet, same rules: no name, email, number plate, VIN, GPS position or phone identifiers; we don't sell them or give them to anyone.
       </li>
       <li>
+        <strong>Engine data search (only with "Other engine")</strong>: from version 1.47.0, if you choose "Other engine", while it's connected the App tries which read-only requests the car's engine computer understands, and sends our Google Apps Script the list of those that answer, with how many bytes come back, never the values. It does so even if you don't share the anonymous data, and only after showing you the notice in the Engine tab. With the list go: the make, taken from the first 3 characters of the chassis number (VIN), which are the same for every car of that maker, never the rest; the number of the engine computer's software, the same on every car with that software; the car you told us in the App, if you did; the country set on the phone; and the App version. The script joins the answers of all the cars with the same engine computer in the same rows, with how many phones took part: there is no code of the phone, date or city, so we can't trace anything back to you. We don't send name, email, number plate, GPS position or phone identifiers. It serves to find out which data to read on engines the App doesn't know yet. If you prefer not to send it, choose a different engine from the list in the App or don't connect it to the car. If you do share the anonymous data, the values of the codes found also go into the summary of each trip (see "Engine technical data").
+      </li>
+      <li>
         <strong>Anonymous daily count</strong>: from version 1.43.0, on the days you open the App, it sends our Google Apps Script a count with no code or identifier at all: the engine chosen, whether the adapter answered that day and whether the DPF data arrived, whether you have Pro, your answer to the anonymous data sharing (yes, no or not asked yet), the App version, the App language and the country set on the phone. The script keeps only the totals per day (how many phones for each combination), not single rows: they can't be traced back to you or your phone, and two counts can't be linked to each other. We don't send name, email, number plate, chassis number (VIN), GPS position or phone identifiers. It only serves to know how many people use the App, on which engines it works and where the DPF data don't arrive.
       </li>
       <li>
@@ -142,7 +145,7 @@
     <h2>2. Data we do not collect</h2>
     <ul>
       <li>No user accounts or registration</li>
-      <li>No third-party analytics or crash reporting services (the only statistics are the anonymous daily count, the optional answers to "What car do you drive?" and the regeneration, engine and App usage data you choose to share)</li>
+      <li>No third-party analytics or crash reporting services (the only statistics are the anonymous daily count, the engine data search with "Other engine", the optional answers to "What car do you drive?" and the regeneration, engine and App usage data you choose to share)</li>
       <li>No advertising SDKs</li>
       <li>
         No location data (on Android 11 and below the operating system
@@ -189,7 +192,7 @@
         Google Play.
       </li>
       <li>
-        <strong>INTERNET</strong>: for purchases and updates through Google Play and, only if you answer, to send "What car do you drive?" and, only if you turn it on, to send the anonymous regeneration data and the engine technical data; and to download the list of engine data to read, which contains nothing of yours.
+        <strong>INTERNET</strong>: for purchases and updates through Google Play and, only if you answer, to send "What car do you drive?" and, only if you turn it on, to send the anonymous regeneration data and the engine technical data; and to download the list of engine data to read, which contains nothing of yours. It's also used for the free trials per car, the anonymous daily count and the engine data search with "Other engine".
       </li>
     </ul>
 
