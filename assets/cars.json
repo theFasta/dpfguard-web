@@ -10,9 +10,11 @@
    "cars": [
     "Dacia Duster",
     "Dacia Logan / Sandero",
+    "Dacia Lodgy / Dokker",
     "Renault Clio III/IV",
     "Renault Kangoo",
     "Renault Mégane II/III",
+    "Renault Scénic 1.5 dCi (-2016)",
     "Renault Mégane IV",
     "Renault Captur",
     "Renault Talisman (1.5 dCi 110)",
@@ -132,7 +134,8 @@
    "maker": "Renault / Nissan / Opel / Fiat",
    "keywords": "m9r",
    "cars": [
-    "Renault Trafic II 2.0 dCi (2007-2014)"
+    "Renault Trafic II 2.0 dCi (2007-2014)",
+    "Renault Koleos 2.0 dCi (-2016)"
    ]
   },
   {
