@@ -298,6 +298,7 @@ section p.lead {
 }
 .compat h3 { margin: 0 0 10px; font-size: 15px; font-weight: 700; }
 .compat p { margin: 0; color: var(--text-2); font-size: 14px; line-height: 1.6; }
+.compat p + p { margin-top: 10px; }
 .compat strong { color: var(--text); }
 .contact-grid {
   display: grid;
