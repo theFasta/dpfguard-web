@@ -1,40 +1,9 @@
-// DPF Guard — "Find your car" and anonymous visit counter (29 Nov 2026).
-// No libraries, no cookies, no identifiers. The car list (cars.json) is
-// generated from the app's engine list (tool/site/cars_json_test.dart in
-// the app repo), and the search works like the app's engine selector.
+// DPF Guard — "Find your car".
 (function () {
   'use strict';
 
   var LANG = (document.documentElement.lang || 'it').slice(0, 2);
-  var COUNTER = 'https://script.google.com/macros/s/AKfycbwcDd0QpsyVA2coNHp-ND0Y4EAbGfx6Roh2KJtkJsWWOU7A7I5VRLzmmIHPujtFp6E7/exec';
 
-  // ---- Anonymous counter: page, language, event; nothing about the visitor.
-  function page() {
-    var p = location.pathname;
-    if (p.indexOf('/privacy') !== -1) return 'privacy';
-    if (p.indexOf('/tester') !== -1) return 'tester';
-    if (p.indexOf('/fap/') !== -1) return 'modello';
-    return 'home';
-  }
-  function hit(event) {
-    if (location.hostname !== 'dpfguard.it') return; // not from local copies
-    var url = COUNTER + '?what=hit&p=' + page() + '&l=' + LANG + '&e=' + event;
-    try {
-      fetch(url, {mode: 'no-cors', keepalive: true, credentials: 'omit'});
-    } catch (err) { /* old browser: no count */ }
-  }
-  hit('view');
-  document.addEventListener('click', function (ev) {
-    var a = ev.target.closest && ev.target.closest('a');
-    if (!a) return;
-    var h = a.getAttribute('href') || '';
-    if (h.indexOf('play.google.com') !== -1) hit('store');
-    else if (h.indexOf('mailto:') === 0 && a.hasAttribute('data-ios')) hit('ios');
-    else if (h.indexOf('mailto:') === 0 && a.hasAttribute('data-notify')) hit('notify');
-    else if (h.indexOf('mailto:') === 0 && h.indexOf('support@') !== -1) hit('tester');
-  });
-
-  // ---- Search, same rules as EngineProfileRegistry.search in the app.
   var box = document.getElementById('car-search');
   if (!box) return;
   var input = box.querySelector('input');
@@ -140,7 +109,6 @@
     return n;
   }
 
-  var counted = '';
   function render() {
     out.textContent = '';
     var q = input.value.trim();
@@ -152,7 +120,6 @@
       if (lines) found.push({e: e, lines: lines});
     });
     found.sort(function (a, b) { return a.e.status === b.e.status ? 0 : a.e.status === 'ok' ? -1 : 1; });
-    var kind = !found.length ? 'unknown' : found[0].e.status === 'ok' ? 'ok' : 'soon';
     if (found.length) {
       found.forEach(function (f) {
         var row = el('div', 'car-hit ' + f.e.status);
@@ -175,16 +142,9 @@
       var m = el('a', null, T.notify);
       m.href = 'mailto:info@dpfguard.it?subject=' + encodeURIComponent(MAIL[0] + q) +
           '&body=' + encodeURIComponent(MAIL[1] + q + '\n');
-      m.setAttribute('data-notify', '');
       none.appendChild(m);
       out.appendChild(none);
     }
-    // One count per search result kind, never the text typed.
-    if (kind !== counted) {
-      counted = kind;
-      clearTimeout(render.t);
-      render.t = setTimeout(function () { hit('search_' + kind); }, 1500);
-    }
   }
-  input.addEventListener('input', function () { counted = ''; render(); });
+  input.addEventListener('input', render);
 })();
