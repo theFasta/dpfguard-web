@@ -66,33 +66,52 @@
   if (!T) return;
 
   var IGNORED = ['classe', 'class', 'klasse', 'clase', 'clasa', 'klasa', 'klasy',
-    'mercedes-benz', 'serie', 'series', 'diesel', 'diésel'];
+    'mercedes-benz', 'serie', 'series', 'diesel'];
+
+  // "megane" finds "Mégane", "citroen" finds "Citroën".
+  function fold(text) {
+    return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
 
   // Years are left out: car lines rarely carry them, and "Qashqai 2019"
   // must still find the Qashqai.
   function words(text) {
-    return text.toLowerCase().split(/[\s,\/·()]+/).filter(function (w) {
+    return fold(text).split(/[\s,\/·()]+/).filter(function (w) {
       return w && IGNORED.indexOf(w) === -1 && !/^(19|20)\d\d$/.test(w);
     });
   }
   function parts(w) { return w.match(/[a-z]+|\d+|[^a-z\d]+/g) || [w]; }
   function esc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
-  // A single letter must stand alone: "c" in "C 220", not in "CDI".
+  // A single letter or digit must stand alone: "c" in "C 220", not in
+  // "CDI"; "5" in "Clio 5", not in "1.5 dCi".
   function pattern(p) {
-    return p.length === 1 ? new RegExp('(^|[^a-z0-9])' + esc(p) + '(?![a-z0-9])')
+    return p.length === 1 ? new RegExp('(^|[^a-z0-9.])' + esc(p) + '(?![a-z0-9.])')
                           : new RegExp(esc(p));
   }
+  // "megane 4" finds "Mégane IV".
+  var ROMAN = {2: 'ii', 3: 'iii', 4: 'iv', 5: 'v', 6: 'vi'};
   function has(text, w) {
+    if (ROMAN[w] && new RegExp('(^|[^a-z0-9])' + ROMAN[w] + '(?![a-z0-9])').test(text)) return true;
     if (w.length > 1 && text.indexOf(w) !== -1) return true;
     return parts(w).every(function (p) { return pattern(p).test(text); });
   }
+  function single(w) { return /^\d$/.test(w); }
+  // "Duster 2" finds the line "Duster", which says no generation; "Clio 5"
+  // must not find "Clio III/IV", nor "Captur 2" the first Captur.
+  function sameCar(line, rest) {
+    var named = rest.some(function (w) { return w.length > 1 && has(line, w); });
+    var generation = /(^|[^a-z0-9])(i{1,3}|iv|v|vi)(?![a-z0-9])|captur/.test(line);
+    return rest.every(function (w) {
+      return has(line, w) || (single(w) && named && !generation);
+    });
+  }
   function matching(e, ws) {
-    var name = (e.engine + ' ' + e.maker + ' ' + e.keywords).toLowerCase();
+    if (ws.every(single)) return null; // "Serie 5" alone names no car here
+    var name = fold(e.engine + ' ' + e.maker + ' ' + e.keywords);
     var rest = ws.filter(function (w) { return !has(name, w); });
     if (!rest.length) return e.cars;
     var lines = e.cars.filter(function (c) {
-      var lc = c.toLowerCase();
-      return rest.every(function (w) { return has(lc, w); });
+      return sameCar(fold(c), rest);
     });
     return lines.length ? lines : null;
   }
@@ -129,7 +148,7 @@
         if (f.lines.length > 4) shown += ' ' + T.more;
         row.appendChild(el('div', 'car-lines', shown));
         if (f.e.status !== 'ok') {
-          var a = el('a', null, T.tester);
+          var a = el('a', 'tester', T.tester);
           a.href = '#tester';
           row.appendChild(a);
         }
@@ -139,6 +158,9 @@
     } else {
       var none = el('div', 'car-hit unknown');
       none.appendChild(el('span', null, T.none + ' '));
+      var t = el('a', 'tester', T.tester);
+      t.href = '#tester';
+      none.appendChild(t);
       var m = el('a', null, T.notify);
       m.href = 'mailto:info@dpfguard.it?subject=' + encodeURIComponent(MAIL[0] + q) +
           '&body=' + encodeURIComponent(MAIL[1] + q + '\n');
